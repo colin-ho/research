@@ -86,6 +86,9 @@ Agents improve by reflecting on trajectories, distilling into memories/skills st
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Cited directly; informs the sub-agent isolation pattern and its limitations
 - [Recursive Language Models](./recursive-language-models.md) — Cited as evidence that models can learn their own context management, supporting the bitter lesson trajectory
 - [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Cited directly for multi-layer action space pattern; shows why code-based actions reduce tool count
+- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Implements learned context offloading through multi-scale folding operations
+- [Agentic Context Engineering](./agentic-context-engineering.md) — Delta-based context evolution as alternative to the static patterns described here
+- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Asynchronous context preprocessing as complement to runtime context management patterns
 
 ---
 

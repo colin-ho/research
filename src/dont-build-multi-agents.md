@@ -63,6 +63,7 @@ Multi-agent collaboration will emerge naturally as single-threaded agents improv
 - [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Both discuss how multi-agent may emerge naturally as models improve, but isn't the right default today
 - [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — CodeAct's self-debugging loop maintains decision continuity, supporting single-threaded designs
 - [Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md) — Decision trace capture becomes harder with distributed agents; reinforces single-threaded preference
+- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Context compression through learned folding as alternative to multi-agent parallelism
 
 ---
 

@@ -119,6 +119,8 @@ Related approaches:
 - [The Bitter Lesson](./the-bitter-lesson.md) — RLMs exemplify letting models discover their own context strategies rather than hand-crafting retrieval pipelines
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both address context fragmentation; RLMs use recursive calls while maintaining decision continuity
 - [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Both use Python REPL as agent interface; CodeAct for tool execution, RLMs for context manipulation
+- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Alternative approach to context rot: learned folding vs recursive decomposition
+- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Both are inference-time scaling axes; sleep-time preprocesses context, RLMs decompose at query time
 
 ---
 

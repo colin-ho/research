@@ -70,6 +70,7 @@ The safety implications of code-executing agents require attention. The paper ac
 - [Recursive Language Models](./recursive-language-models.md) — Both use code/REPL as the interface for agent actions; RLMs extend this to context decomposition
 - [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — CodeAct exemplifies the bitter lesson: leveraging models' existing code knowledge rather than hand-crafting tool schemas
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — CodeAct's self-debugging loop maintains decision continuity, supporting single-threaded agent designs
+- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Both address long-horizon agent execution; CodeAct through self-debugging, AgentFold through context management
 
 ---
 
