@@ -1,7 +1,7 @@
 # Synthesis
 
 **Last Updated:** 2026-01-20
-**Notes Analyzed:** 7
+**Notes Analyzed:** 8
 
 ---
 
@@ -12,6 +12,8 @@ This collection circles a single question: **what structure do AI systems actual
 The bitter lesson casts a long shadow. Sutton's 2019 observation—that general methods leveraging computation beat hand-crafted domain knowledge—reappears in every subsequent note, applied to different domains. LLM application architecture, multi-agent systems, context management, even enterprise software are all analyzed through this lens. The collection treats the bitter lesson not as historical curiosity but as active prediction about where AI engineering is heading.
 
 A secondary theme concerns **context as the fundamental bottleneck**. Multiple notes converge on the finding that context windows, despite growing larger, create diminishing returns. The empirical work on context rot, the production patterns for context offloading, the RLM approach to context decomposition—all respond to the same underlying constraint. Context isn't just limited; it actively degrades model performance when mismanaged.
+
+A third theme is **code as the natural interface for agent actions**. [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) demonstrates that agents perform significantly better when expressing actions as executable Python rather than JSON or text—up to 20% higher success rates on multi-tool tasks. This connects to the bitter lesson: leveraging models' existing code knowledge from pretraining rather than hand-crafting action schemas. [Agent Design Patterns](./agent-design-patterns.md) cites CodeAct directly, and [Recursive Language Models](./recursive-language-models.md) uses the same Python REPL paradigm for context manipulation.
 
 ---
 
@@ -35,6 +37,12 @@ The most surprising finding from context rot research: shuffled text outperforms
 
 This insight is already reflected in production systems. [Agent Design Patterns](./agent-design-patterns.md) notes that Claude Code uses subagents only for answering questions, never for parallel code generation. The "edit apply" pattern—large model generates diffs, small model applies—frequently failed precisely because decision-making was distributed. The collection suggests multi-agent will emerge naturally as communication improves, but isn't the right default today.
 
+### Code as Action Medium
+
+[CodeAct](./executable-code-actions-elicit-better-llm-agents.md) makes a compelling empirical case that executable Python code is superior to JSON or structured text for agent actions. The advantages are structural: code provides control flow (loops, conditionals), intermediate variable storage, native composition, and access to the entire Python ecosystem. More significantly, integrating with a live interpreter creates a self-debugging loop where agents observe execution results and revise their approach—a capability that static action formats cannot support.
+
+This finding influences production patterns directly. [Agent Design Patterns](./agent-design-patterns.md) cites CodeAct when discussing multi-layer action spaces and why production agents like Claude Code use only ~12 tools while delegating complexity to code. The paradigm extends beyond tool use: [Recursive Language Models](./recursive-language-models.md) uses the same Python REPL interface for context manipulation, not just action execution. The code-as-interface pattern appears to be converging across different agent architectures.
+
 ### Decision Traces as New Infrastructure
 
 [Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md) introduces a complementary angle: the enterprise opportunity in capturing what current systems don't—decision traces. The reasoning that connects data to action (exception logic, precedent, cross-system synthesis) was never treated as data. As agents automate decisions, there's structural opportunity to persist that reasoning as queryable precedent.
@@ -52,6 +60,8 @@ This connects back to context management: decision traces are a form of context 
 - **Multi-agent vs. single-threaded**: [Agent Design Patterns](./agent-design-patterns.md) includes sub-agent isolation as a production pattern; [Don't Build Multi-Agents](./dont-build-multi-agents.md) argues against parallel decision-making. Both agree subagents work for read-only tasks but diverge on when (if ever) parallel write operations make sense.
 
 - **Hand-crafted vs. learned context management**: Current production relies on engineered patterns (offloading, caching, isolation). [Recursive Language Models](./recursive-language-models.md) shows models can learn decomposition strategies. The open question is timeline: when does learned context management become reliable enough to replace hand-crafted approaches?
+
+- **Tool schemas vs. code execution**: [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) argues for code as action medium; [Agent Design Patterns](./agent-design-patterns.md) cites this for minimal tool counts. But code execution carries security implications the paper acknowledges—agents "may potentially break free of sandbox restrictions." The tension between expressiveness and containment isn't resolved.
 
 ---
 
@@ -74,11 +84,13 @@ Viewing the collection as a whole reveals patterns not visible in individual not
 | Tag | Count | Notes |
 |-----|-------|-------|
 | context-management | 3 | [Agent Design Patterns](./agent-design-patterns.md), [Recursive Language Models](./recursive-language-models.md), [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) |
+| agents | 3 | [Agent Design Patterns](./agent-design-patterns.md), [Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md), [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) |
 | agent-architecture | 3 | [Learning the Bitter Lesson](./learning-the-bitter-lesson.md), [Agent Design Patterns](./agent-design-patterns.md), [Don't Build Multi-Agents](./dont-build-multi-agents.md) |
+| code-generation | 1 | [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) |
+| tool-use | 1 | [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) |
 | bitter-lesson | 2 | [The Bitter Lesson](./the-bitter-lesson.md), [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) |
 | multi-agent-systems | 2 | [Agent Design Patterns](./agent-design-patterns.md), [Don't Build Multi-Agents](./dont-build-multi-agents.md) |
 | scaling | 1 | [The Bitter Lesson](./the-bitter-lesson.md) |
-| ai-agents | 2 | [Agent Design Patterns](./agent-design-patterns.md), [Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md) |
 | enterprise-software | 1 | [Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md) |
 | inference-scaling | 1 | [Recursive Language Models](./recursive-language-models.md) |
 | llm-evaluation | 1 | [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) |
@@ -90,6 +102,7 @@ Viewing the collection as a whole reveals patterns not visible in individual not
 | Date | Note | Key Contribution |
 |------|------|------------------|
 | 2019-03-13 | [The Bitter Lesson](./the-bitter-lesson.md) | Foundational thesis: general methods that scale with computation beat hand-crafted knowledge |
+| 2024-02 | [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) | Agents perform better with executable code actions; up to 20% improvement on multi-tool tasks |
 | 2025-06-12 | [Don't Build Multi-Agents](./dont-build-multi-agents.md) | Argues parallel agents fail from distributed decision-making; single-threaded is better default |
 | 2025-07-14 | [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) | Empirical evidence that LLM performance degrades with context length |
 | 2025-07-30 | [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) | Applies bitter lesson to AI engineering; scaffolding as temporary necessity |
@@ -125,6 +138,8 @@ Viewing the collection as a whole reveals patterns not visible in individual not
 - How should context compression models be trained? ([Don't Build Multi-Agents](./dont-build-multi-agents.md))
 - What signals indicate scaffolding became bottleneck rather than support? ([Learning the Bitter Lesson](./learning-the-bitter-lesson.md))
 - How should teams organize to make regular architectural re-evaluation practical? ([Learning the Bitter Lesson](./learning-the-bitter-lesson.md))
+- What sandboxing strategies effectively contain code-executing agents while preserving their utility? ([CodeAct](./executable-code-actions-elicit-better-llm-agents.md))
+- How does CodeAct performance change with models specifically trained for code? ([CodeAct](./executable-code-actions-elicit-better-llm-agents.md))
 
 ### On Enterprise Applications
 - How will context graphs handle tension between decision auditability and privacy/compliance? ([Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md))
@@ -144,12 +159,14 @@ Based on current notes, the collection would benefit from:
 - [ ] **Multi-hop reasoning under context pressure**: How does context rot affect reasoning chains, not just retrieval?
 - [ ] **Production failure modes**: Post-mortems from deployed agent systems, not just architectural recommendations
 - [ ] **International/non-US context**: Most cited sources are US-centric (Anthropic, OpenAI, Foundation Capital)
+- [ ] **Sandbox containment strategies**: How to balance CodeAct's expressiveness benefits against security risks of code execution
+- [ ] **Self-debugging dynamics**: When does iterative error correction work vs. when do error cascades compound?
 
 ---
 
 ## Collection Stats
 
-- **Total Notes:** 7
+- **Total Notes:** 8
 - **Date Range:** March 2019 to January 2026
-- **Top Authors:** Lance Martin (2 notes), Rich Sutton (1), Walden Yan (1), Alex Zhang & Omar Khattab (1), Chroma team (1), Foundation Capital (1)
-- **Most Common Tags:** context-management, agent-architecture, multi-agent-systems, bitter-lesson
+- **Top Authors:** Lance Martin (2 notes), Xingyao Wang et al. (1), Rich Sutton (1), Walden Yan (1), Alex Zhang & Omar Khattab (1), Chroma team (1), Foundation Capital (1)
+- **Most Common Tags:** context-management, agents, agent-architecture, code-generation, tool-use, bitter-lesson

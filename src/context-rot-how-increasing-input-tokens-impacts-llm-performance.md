@@ -64,6 +64,7 @@ Models couldn't reliably copy repeated text at length. Failure modes: early stop
 - [Recursive Language Models](./recursive-language-models.md) — Proposes inference-time decomposition as a solution to the context rot problem documented here
 - [Agent Design Patterns](./agent-design-patterns.md) — Cites this research directly; context rot motivates several production patterns like offloading and sub-agent isolation
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both papers inform why context curation matters more than context capacity
+- [Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md) — Motivates storing decision traces externally rather than keeping in degrading agent context
 
 ---
 

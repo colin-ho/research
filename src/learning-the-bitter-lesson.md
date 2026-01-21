@@ -84,6 +84,8 @@ Trajectory suggests progressively simpler architectures. Today's multi-agent sys
 - [Agent Design Patterns](./agent-design-patterns.md) — The production patterns discussed here, explicitly framed as temporary scaffolding per the bitter lesson
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both predict multi-agent architectures will simplify as models improve; current complexity is scaffolding
 - [Recursive Language Models](./recursive-language-models.md) — Example of models learning their own context management, validating the bitter lesson trajectory
+- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Exemplifies the bitter lesson: leveraging models' code knowledge rather than hand-crafting action schemas
+- [Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md) — Both discuss temporary scaffolding; context graphs persist decision traces regardless of how agent architectures evolve
 
 ---
 

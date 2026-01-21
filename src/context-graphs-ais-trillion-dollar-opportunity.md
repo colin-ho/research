@@ -78,6 +78,8 @@ The feedback loop is what makes this compound: captured decision traces become s
 
 - [Agent Design Patterns](./agent-design-patterns.md) — The production patterns agents use today; context graphs would capture the decision traces these patterns generate
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Decision trace capture becomes harder with distributed agents; supports single-threaded designs where decisions are centralized
+- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Both discuss how current agent architectures are temporary scaffolding; context graphs are infrastructure that persists regardless
+- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Motivates why decision traces should be stored externally rather than kept in agent context
 
 ---
 

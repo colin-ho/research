@@ -118,6 +118,7 @@ Related approaches:
 - [Agent Design Patterns](./agent-design-patterns.md) — Discusses context offloading and sub-agent isolation as production patterns; RLMs offer a complementary inference-time approach
 - [The Bitter Lesson](./the-bitter-lesson.md) — RLMs exemplify letting models discover their own context strategies rather than hand-crafting retrieval pipelines
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both address context fragmentation; RLMs use recursive calls while maintaining decision continuity
+- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Both use Python REPL as agent interface; CodeAct for tool execution, RLMs for context manipulation
 
 ---
 

@@ -85,6 +85,7 @@ Agents improve by reflecting on trajectories, distilling into memories/skills st
 - [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Cited directly as empirical motivation for context offloading and isolation patterns
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Cited directly; informs the sub-agent isolation pattern and its limitations
 - [Recursive Language Models](./recursive-language-models.md) — Cited as evidence that models can learn their own context management, supporting the bitter lesson trajectory
+- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Cited directly for multi-layer action space pattern; shows why code-based actions reduce tool count
 
 ---
 
