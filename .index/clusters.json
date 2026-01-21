@@ -1,86 +1,31 @@
 {
   "clusters": [
     {
-      "id": "resource-optimization",
-      "name": "Context Management & Efficiency Optimization In Language Model Inference",
+      "id": "software-architecture-for-ai-systems",
+      "name": "Workflows Vs Agents & Simplicity Vs Complexity Tradeoffs",
       "notes": [
-        "agentfold-long-horizon-web-agents-proactive-context-management.md",
-        "demystifying-evals-for-ai-agents.md",
-        "recursive-language-models.md",
-        "sleep-time-compute-beyond-inference-scaling-at-test-time.md",
-        "the-bitter-lesson.md",
-        "the-context-graph-manifesto.md"
+        "building-effective-ai-agents-1.md"
       ],
       "dominant_themes": [
+        "workflows vs agents",
+        "simplicity vs complexity tradeoffs",
+        "prompt chaining",
+        "progressive enhancement from basic to sophisticated systems",
+        "practical ai implementation"
+      ]
+    },
+    {
+      "id": "practical-ai-implementation",
+      "name": "Recursive Language Models & Practical Implementation Of Recursive Processing",
+      "notes": [
+        "recursive-language-models-the-paradigm-of-2026.md"
+      ],
+      "dominant_themes": [
+        "recursive language models",
+        "practical implementation of recursive processing",
         "context management",
-        "efficiency optimization in language model inference",
-        "long-horizon tasks",
-        "scaling challenges for long-horizon reasoning",
-        "memory and attention management in ai systems"
-      ]
-    },
-    {
-      "id": "architectural-patterns",
-      "name": "Context Management And Evolution & Self-Improving Ai Systems",
-      "notes": [
-        "agentic-context-engineering.md",
-        "context-rot-how-increasing-input-tokens-impacts-llm-performance.md"
-      ],
-      "dominant_themes": [
-        "context management and evolution",
-        "self-improving ai systems",
-        "delta updates",
-        "efficient inference-time adaptation",
-        "three-component architecture"
-      ]
-    },
-    {
-      "id": "scalability-challenges",
-      "name": "Decision Traces & Organizational Memory",
-      "notes": [
-        "context-graphs-ais-trillion-dollar-opportunity.md",
-        "what-the-ontology-debate-gets-wrong.md"
-      ],
-      "dominant_themes": [
-        "decision traces",
-        "organizational memory",
-        "systems of record",
-        "ai-native architecture",
-        "context graphs"
-      ]
-    },
-    {
-      "id": "production-system-design",
-      "name": "Multi-Agent Systems & Event Clock Vs State Clock",
-      "notes": [
-        "agent-design-patterns.md",
-        "dont-build-multi-agents.md",
-        "executable-code-actions-elicit-better-llm-agents.md",
-        "how-to-build-a-context-graph.md",
-        "learning-the-bitter-lesson.md",
-        "what-everyone-is-getting-wrong-about-context.md",
-        "wtf-is-a-context-graph.md"
-      ],
-      "dominant_themes": [
-        "multi-agent systems",
-        "event clock vs state clock",
-        "context graph",
-        "context management",
-        "context offloading"
-      ]
-    },
-    {
-      "id": "evolution-of-ai-capabilities",
-      "name": "Ai-Driven Workflow Automation & Enterprise Software Evolution",
-      "notes": [
-        "long-live-systems-of-record.md"
-      ],
-      "dominant_themes": [
-        "ai-driven workflow automation",
-        "enterprise software evolution",
-        "data contracts",
-        "technology platform strategy",
-        "systems of record"
+        "future of long-context ai systems",
+        "python repl"
       ]
     }
   ]
