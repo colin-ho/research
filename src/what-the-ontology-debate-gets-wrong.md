@@ -74,14 +74,12 @@ The companies that win in context infrastructure won't be those who figure out h
 
 ## Related Notes
 
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — The "learned ontology" view this post pushes back against; agrees on decision traces, disagrees on approach
-- [WTF is a Context Graph?](./wtf-is-a-context-graph.md) — Synthesizes this perspective with others; frames the debate as different parts of the same elephant
-- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — Animesh Koratana's learned-ontology view that this post critiques
-- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — Gil Feig's complementary argument that format matters less than selection and coordination
-- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — Agrees that LLMs can read structured formats; format flexibility
-- [Long Live Systems of Record](./long-live-systems-of-record.md) — The baseline view on enterprise data architecture that both sides build on
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — The bitter lesson argument that this post partially resists: some structure (adopted ontologies) is genuinely useful
-
+- [WTF is a Context Graph? A Guide to the Trillion-Dollar Problem](./wtf-is-a-context-graph.md) — words:0.37, concept:0.11, related:0.24 (score: 0.25)
+- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — words:0.25, concept:0.12, tag:0.15, related:0.14 (score: 0.19)
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — words:0.25, concept:0.11, related:0.05 (score: 0.18)
+- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — words:0.23, concept:0.11 (score: 0.15)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — words:0.19 (score: 0.12)
+- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — related:0.11 (score: 0.09)
 ---
 
 ## Open Questions

@@ -114,16 +114,14 @@ Related approaches:
 
 ## Related Notes
 
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Empirical evidence for the performance degradation that RLMs sidestep through decomposition
-- [Agent Design Patterns](./agent-design-patterns.md) — Discusses context offloading and sub-agent isolation as production patterns; RLMs offer a complementary inference-time approach
-- [The Bitter Lesson](./the-bitter-lesson.md) — RLMs exemplify letting models discover their own context strategies rather than hand-crafting retrieval pipelines
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — RLMs provide evidence for the bitter lesson trajectory: models learning context management rather than relying on hand-crafted patterns
-- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both address context fragmentation; RLMs use recursive calls while maintaining decision continuity
-- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Both use Python REPL as agent interface; CodeAct for tool execution, RLMs for context manipulation
-- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Alternative approach to context rot: learned folding vs recursive decomposition
-- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Both are inference-time scaling axes; sleep-time preprocesses context, RLMs decompose at query time
-- [Agentic Context Engineering](./agentic-context-engineering.md) — Another inference-time context management approach; ACE evolves context across runs, RLMs decompose within runs
-
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — words:0.27, related:0.18 (score: 0.17)
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — words:0.20, concept:0.06, related:0.11 (score: 0.14)
+- [Sleep-time Compute: Beyond Inference Scaling at Test-time](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — words:0.21 (score: 0.14)
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](./agentic-context-engineering.md) — words:0.21, related:0.11 (score: 0.13)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.15, related:0.05 (score: 0.10)
+- [Agent Design Patterns](./agent-design-patterns.md) — concept:0.06, related:0.11 (score: 0.09)
+- [Executable Code Actions Elicit Better LLM Agents](./executable-code-actions-elicit-better-llm-agents.md) — related:0.05 (score: 0.08)
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — related:0.05 (score: 0.07)
 ---
 
 ## Open Questions

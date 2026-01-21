@@ -66,16 +66,11 @@ Companies that build this will have "organizational intelligence that compounds"
 
 ## Related Notes
 
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — The investment thesis this post operationalizes; decision traces as trillion-dollar opportunity
-- [WTF is a Context Graph?](./wtf-is-a-context-graph.md) — Synthesizes multiple definitions including this one; frames context graphs as flywheel
-- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — Kirk Marple's pushback on learned ontologies; argues for adoption + extension
-- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — Complements this view with focus on runtime selection and coordination
-- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — Triples-based view; format flexibility for LLM retrieval
-- [Long Live Systems of Record](./long-live-systems-of-record.md) — The "state clock" this post says is insufficient; motivates the "event clock"
-- [Agent Design Patterns](./agent-design-patterns.md) — Agents generating the trajectories that build world models
-- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Could contribute to world model construction through asynchronous preprocessing
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — World models emerging from agent walks rather than prescribed schemas
-
+- [WTF is a Context Graph? A Guide to the Trillion-Dollar Problem](./wtf-is-a-context-graph.md) — words:0.31, concept:0.11, tag:0.25 (score: 0.23)
+- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — words:0.23, concept:0.11 (score: 0.15)
+- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — words:0.19, concept:0.06 (score: 0.12)
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — words:0.17, concept:0.11, related:0.05 (score: 0.12)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.17 (score: 0.10)
 ---
 
 ## Open Questions

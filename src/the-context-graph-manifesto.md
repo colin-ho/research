@@ -91,15 +91,14 @@ Both major AI research figures mentioned have moved from LLMs to "next big thing
 
 ## Related Notes
 
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — Business framing; this post provides technical foundations
-- [WTF is a Context Graph?](./wtf-is-a-context-graph.md) — Synthesizes this manifesto with other perspectives; format flexibility is one of several principles
-- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — Implementation view; both agree structure emerges from use
-- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — Kirk Marple on adopting existing ontologies; both agree LLMs change the syntax barrier
-- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — Gil Feig on selection; complements this view that format matters less than retrieval optimization
-- [Long Live Systems of Record](./long-live-systems-of-record.md) — The enterprise data architecture that context graphs build on top of
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Why structured context may help: shuffled text outperformed coherent text
-- [Agent Design Patterns](./agent-design-patterns.md) — Production patterns that would benefit from this manifesto's approach to context retrieval
-
+- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — words:0.25, concept:0.12, tag:0.15, related:0.14 (score: 0.19)
+- [WTF is a Context Graph? A Guide to the Trillion-Dollar Problem](./wtf-is-a-context-graph.md) — words:0.24, related:0.09 (score: 0.15)
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — words:0.20 (score: 0.12)
+- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — words:0.19, concept:0.06 (score: 0.12)
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](./agentic-context-engineering.md) — words:0.18 (score: 0.11)
+- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — related:0.09 (score: 0.10)
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — words:0.15 (score: 0.09)
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — concept:0.06 (score: 0.07)
 ---
 
 ## Open Questions

@@ -58,13 +58,16 @@ Successful emerging tools don't build new UIs to replace existing systems. Inste
 
 ## Related Notes
 
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — Responds to and extends this thesis; agrees on canonical data need but argues decision traces are the bigger opportunity
-- [WTF is a Context Graph?](./wtf-is-a-context-graph.md) — Cites this post as foundational; explores how systems of record evolve when agents live in the execution path
-- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — Addresses the ontology question this post raises; argues adoption over learning
-- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — Complements this view; when agents pull from systems of record, selection and coordination become the hard problem
-- [Agent Design Patterns](./agent-design-patterns.md) — Production patterns for agents that interact with systems of record; context offloading and caching patterns
-- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — If agents access systems of record, single-threaded designs avoid write conflicts
-
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — words:0.25, concept:0.11, tag:0.30, related:0.05 (score: 0.20)
+- [WTF is a Context Graph? A Guide to the Trillion-Dollar Problem](./wtf-is-a-context-graph.md) — words:0.26, concept:0.11 (score: 0.17)
+- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — words:0.19 (score: 0.12)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.16, related:0.11 (score: 0.10)
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](./agentic-context-engineering.md) — related:0.11 (score: 0.09)
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — related:0.18 (score: 0.09)
+- [Executable Code Actions Elicit Better LLM Agents](./executable-code-actions-elicit-better-llm-agents.md) — related:0.11 (score: 0.08)
+- [Agent Design Patterns](./agent-design-patterns.md) — related:0.05 (score: 0.07)
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — related:0.11 (score: 0.07)
+- [Sleep-time Compute: Beyond Inference Scaling at Test-time](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — related:0.05 (score: 0.06)
 ---
 
 ## Open Questions

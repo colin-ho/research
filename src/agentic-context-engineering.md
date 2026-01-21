@@ -60,16 +60,15 @@ The paper identifies several open problems: online and continuous learning for h
 
 ## Related Notes
 
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — ACE's "context collapse" is related; both show LLM performance degrades with poorly managed context
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — ACE enables models to improve their own prompts, another step toward self-improving systems
-- [The Bitter Lesson](./the-bitter-lesson.md) — ACE shows models can learn context management rather than requiring hand-crafted prompts
-- [Agent Design Patterns](./agent-design-patterns.md) — ACE offers dynamic alternative to static patterns; contexts evolve rather than being hand-crafted
-- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Both address context evolution; AgentFold compresses interaction history, ACE accumulates insights
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — ACE's itemized deltas are a form of structured decision capture at the prompt level
-- [Recursive Language Models](./recursive-language-models.md) — Both are inference-time context strategies; RLMs decompose, ACE evolves across runs
-- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Both improve efficiency; sleep-time preprocesses, ACE accumulates reusable insights
-- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — ACE operates on single-agent context; multi-agent would need coordinated evolution
-
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — words:0.29, related:0.24 (score: 0.19)
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — words:0.20, related:0.24 (score: 0.14)
+- [Recursive Language Models](./recursive-language-models.md) — words:0.21, related:0.11 (score: 0.13)
+- [Sleep-time Compute: Beyond Inference Scaling at Test-time](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — words:0.19, related:0.11 (score: 0.12)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.16, tag:0.11, related:0.11 (score: 0.11)
+- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — words:0.18 (score: 0.11)
+- [Agent Design Patterns](./agent-design-patterns.md) — words:0.18 (score: 0.11)
+- [Executable Code Actions Elicit Better LLM Agents](./executable-code-actions-elicit-better-llm-agents.md) — words:0.15, related:0.17 (score: 0.10)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — related:0.11 (score: 0.09)
 ---
 
 ## Open Questions

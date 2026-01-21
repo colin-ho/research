@@ -79,16 +79,16 @@ The authors identify reinforcement learning as the clear next step: the current 
 
 ## Related Notes
 
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Empirical evidence for the performance degradation AgentFold addresses; context saturation is the core problem
-- [Recursive Language Models](./recursive-language-models.md) — Alternative inference-time approach to context management; RLMs decompose, AgentFold compresses
-- [Agent Design Patterns](./agent-design-patterns.md) — Production patterns for context offloading; AgentFold learns these policies rather than hand-coding them
-- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both favor single-threaded designs with context compression over distributing work across agents
-- [The Bitter Lesson](./the-bitter-lesson.md) — AgentFold exemplifies learning folding policies rather than hard-coding summarization rules
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Trained context management as evolution toward models handling their own scaffolding
-- [Agentic Context Engineering](./agentic-context-engineering.md) — Both evolve context; AgentFold compresses history within runs, ACE accumulates insights across runs
-- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Complementary timing: sleep-time preprocesses, AgentFold manages runtime context
-- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Both address long-horizon execution; CodeAct through self-debugging, AgentFold through compression
-
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — words:0.29, related:0.25 (score: 0.19)
+- [Recursive Language Models](./recursive-language-models.md) — words:0.27, related:0.18 (score: 0.17)
+- [Executable Code Actions Elicit Better LLM Agents](./executable-code-actions-elicit-better-llm-agents.md) — words:0.20, tag:0.15, related:0.18 (score: 0.15)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.21, related:0.18 (score: 0.14)
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](./agentic-context-engineering.md) — words:0.20, related:0.24 (score: 0.14)
+- [Sleep-time Compute: Beyond Inference Scaling at Test-time](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — words:0.22, related:0.11 (score: 0.14)
+- [Agent Design Patterns](./agent-design-patterns.md) — words:0.17, concept:0.05, related:0.05 (score: 0.12)
+- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — words:0.15 (score: 0.09)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — related:0.11 (score: 0.07)
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — related:0.05 (score: 0.05)
 ---
 
 ## Open Questions

@@ -101,11 +101,10 @@ For agent-to-agent communication across the public web, something like RDF and s
 
 ## Related Notes
 
-- [Long Live Systems of Record](./long-live-systems-of-record.md) — Jamin Ball's thesis that this synthesis responds to; agents raise the bar for what a good system of record looks like
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — One of the key perspectives synthesized here; focuses on decision trace capture as the durable opportunity
-- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — Animesh Koratana's implementation perspective; agent trajectories as world model construction
-- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — Kirk Marple's argument against learned-from-scratch ontologies; adopt existing foundations
-- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — Gil Feig's focus on selection and coordination as the real hard problem
-- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — Daniel's argument that format doesn't matter; optimise for LLM retrieval
-- [Agent Design Patterns](./agent-design-patterns.md) — Production patterns that generate the decision traces context graphs would capture
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Why context curation matters; motivates external storage over in-context accumulation
+- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — words:0.37, concept:0.11, related:0.24 (score: 0.25)
+- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — words:0.31, concept:0.11, tag:0.25 (score: 0.23)
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — words:0.30, concept:0.18, related:0.11 (score: 0.21)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — words:0.26, concept:0.11 (score: 0.17)
+- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — words:0.24, related:0.09 (score: 0.15)
+- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — words:0.17, concept:0.05 (score: 0.11)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.16 (score: 0.10)

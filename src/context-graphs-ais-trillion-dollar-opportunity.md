@@ -76,15 +76,15 @@ The feedback loop is what makes this compound: captured decision traces become s
 
 ## Related Notes
 
-- [Long Live Systems of Record](./long-live-systems-of-record.md) — The thesis this post responds to and extends; agrees agents need canonical data but argues decision traces are the bigger opportunity
-- [WTF is a Context Graph?](./wtf-is-a-context-graph.md) — Synthesizes multiple definitions including this one; frames context graphs as a flywheel rather than static structure
-- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — Implementation perspective on capturing decision traces through agent trajectories and world models
-- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — Pushes back on learned ontologies; argues adoption plus decision trace focus is the real path
-- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — Focuses on selection and coordination rather than structure; complementary hard problem to trace capture
-- [Agent Design Patterns](./agent-design-patterns.md) — The production patterns agents use today; context graphs would capture the decision traces these patterns generate
-- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Decision trace capture becomes harder with distributed agents; supports single-threaded designs where decisions are centralized
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Motivates why decision traces should be stored externally rather than kept in agent context
-
+- [WTF is a Context Graph? A Guide to the Trillion-Dollar Problem](./wtf-is-a-context-graph.md) — words:0.30, concept:0.18, related:0.11 (score: 0.21)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — words:0.25, concept:0.11, tag:0.30, related:0.05 (score: 0.20)
+- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — words:0.25, concept:0.11, related:0.05 (score: 0.18)
+- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — words:0.17, concept:0.11, related:0.05 (score: 0.12)
+- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — related:0.05 (score: 0.09)
+- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — concept:0.06 (score: 0.07)
+- [Recursive Language Models](./recursive-language-models.md) — related:0.05 (score: 0.07)
+- [Agent Design Patterns](./agent-design-patterns.md) — related:0.05 (score: 0.06)
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — related:0.05 (score: 0.05)
 ---
 
 ## Open Questions

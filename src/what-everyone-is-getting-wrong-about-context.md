@@ -73,15 +73,12 @@ The article implies that the context graph space will evolve toward more sophist
 
 ## Related Notes
 
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — Decision trace capture complements this view; this post focuses on runtime selection
-- [WTF is a Context Graph?](./wtf-is-a-context-graph.md) — Synthesizes this perspective with others; coordination is one layer of the flywheel
-- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — World model view; this post focuses on the runtime coordination layer that queries the world model
-- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — Agrees that format matters less than most discussions assume
-- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — Daniel's argument that format is a design choice; this post adds selection as the harder problem
-- [Long Live Systems of Record](./long-live-systems-of-record.md) — When agents pull from systems of record, selection becomes the fragility point
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Why selection matters: stuffing in mediocre context makes answers worse
-- [Agent Design Patterns](./agent-design-patterns.md) — Production patterns that this post's principles inform: caching, progressive disclosure, context offloading
-
+- [WTF is a Context Graph? A Guide to the Trillion-Dollar Problem](./wtf-is-a-context-graph.md) — words:0.17, concept:0.05 (score: 0.11)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.19 (score: 0.11)
+- [Agent Design Patterns](./agent-design-patterns.md) — words:0.16 (score: 0.10)
+- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — related:0.09 (score: 0.10)
+- [What the Ontology Debate Gets Wrong](./what-the-ontology-debate-gets-wrong.md) — related:0.11 (score: 0.09)
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — related:0.05 (score: 0.09)
 ---
 
 ## Open Questions

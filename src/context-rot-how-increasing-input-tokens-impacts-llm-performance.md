@@ -61,16 +61,15 @@ Models couldn't reliably copy repeated text at length. Failure modes: early stop
 
 ## Related Notes
 
-- [Recursive Language Models](./recursive-language-models.md) — Proposes inference-time decomposition as a solution to the context rot problem documented here
-- [Agent Design Patterns](./agent-design-patterns.md) — Cites this research directly; context rot motivates several production patterns like offloading and sub-agent isolation
-- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both papers inform why context curation matters more than context capacity
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — Motivates storing decision traces externally rather than keeping in degrading agent context
-- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Directly addresses context saturation through learned multi-scale folding operations
-- [Agentic Context Engineering](./agentic-context-engineering.md) — Identifies "context collapse" as related failure mode when LLMs rewrite their own prompts
-- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Preprocessing context before queries may reduce effective context length at test time
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Context rot provides empirical foundation for why current scaffolding patterns exist
-- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Multi-turn self-debugging trades context growth for error recovery; shows the tradeoff
-
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — words:0.29, related:0.25 (score: 0.19)
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](./agentic-context-engineering.md) — words:0.29, related:0.24 (score: 0.19)
+- [Sleep-time Compute: Beyond Inference Scaling at Test-time](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — words:0.26, related:0.11 (score: 0.16)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.21, related:0.18 (score: 0.14)
+- [Recursive Language Models](./recursive-language-models.md) — words:0.20, concept:0.06, related:0.11 (score: 0.14)
+- [The Context Graph Manifesto](./the-context-graph-manifesto.md) — words:0.20 (score: 0.12)
+- [Executable Code Actions Elicit Better LLM Agents](./executable-code-actions-elicit-better-llm-agents.md) — words:0.17, related:0.18 (score: 0.12)
+- [Agent Design Patterns](./agent-design-patterns.md) — words:0.15, concept:0.06, related:0.05 (score: 0.10)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — related:0.18 (score: 0.09)
 ---
 
 ## Open Questions

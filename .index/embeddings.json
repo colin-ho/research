@@ -1,0 +1,675 @@
+{
+  "agent-design-patterns.md": {
+    "key_concepts": [
+      "context management",
+      "agent design patterns",
+      "context offloading",
+      "multi-layer action space",
+      "progressive disclosure",
+      "prompt caching",
+      "sub-agent isolation",
+      "context rot",
+      "Model Context Protocol (MCP)",
+      "bitter lesson"
+    ],
+    "main_claims": [
+      "Context is a finite resource with diminishing returns as task complexity doubles every 7 months",
+      "Production agents converge on treating context like memory not disk storage",
+      "Successful agents use fewer tools and delegate complexity to code rather than exposing many tools",
+      "Context offloading to files is superior to summarization for preserving useful information",
+      "Current hand-crafted patterns are temporary scaffolding before models learn self-context management"
+    ],
+    "themes": [
+      "resource optimization",
+      "architectural patterns",
+      "scalability challenges",
+      "production system design",
+      "evolution of AI capabilities"
+    ],
+    "related_to": [
+      "multi-agent systems",
+      "AI system architecture",
+      "language model limitations",
+      "production AI deployment",
+      "tool use and function calling",
+      "memory management in AI",
+      "agent coordination",
+      "long-running AI tasks",
+      "AI system observability",
+      "continuous learning systems"
+    ]
+  },
+  "agentfold-long-horizon-web-agents-proactive-context-management.md": {
+    "key_concepts": [
+      "context management",
+      "web agents",
+      "long-horizon tasks",
+      "AgentFold",
+      "folding operations",
+      "multi-scale summarization",
+      "context saturation",
+      "granular condensation",
+      "deep consolidation",
+      "proactive compression"
+    ],
+    "main_claims": [
+      "ReAct-style append-only history leads to context saturation while fixed summarization causes irreversible information loss",
+      "AgentFold treats context as an active cognitive workspace with learned folding operations at multiple scales",
+      "The approach achieves 92% less context usage than ReAct at 100 turns while maintaining performance",
+      "A 30B parameter model with AgentFold matches proprietary agents like OpenAI's o4-mini on browsing benchmarks",
+      "Multi-scale folding (granular condensation and deep consolidation) preserves critical details while abstracting completed subtasks"
+    ],
+    "themes": [
+      "memory and attention management in AI systems",
+      "scaling challenges for long-horizon reasoning",
+      "learned versus rule-based compression strategies",
+      "cognitive architectures for autonomous agents",
+      "efficiency optimization in language model inference"
+    ],
+    "related_to": [
+      "context window limitations",
+      "retrieval-augmented generation",
+      "working memory models",
+      "reinforcement learning for agents",
+      "multi-agent systems",
+      "recursive language models",
+      "agent design patterns",
+      "self-correcting systems",
+      "inference-time compute scaling",
+      "LLM attention mechanisms"
+    ]
+  },
+  "agentic-context-engineering.md": {
+    "key_concepts": [
+      "agentic context engineering",
+      "brevity bias",
+      "context collapse",
+      "delta updates",
+      "three-component architecture",
+      "generator-reflector-curator",
+      "structured context evolution",
+      "self-improving language models",
+      "prompt optimization",
+      "semantic deduplication"
+    ],
+    "main_claims": [
+      "Existing automated prompt optimization methods suffer from brevity bias and context collapse when LLMs rewrite their own contexts",
+      "ACE's three-component system with delta updates prevents context degradation by avoiding full rewrites",
+      "Structured bullet-point contexts enable fine-grained retrieval and deterministic merging while preventing information loss",
+      "ACE achieves significant performance gains (+10.6% on agent benchmarks, +8.6% on financial reasoning) while reducing adaptation latency by 87%",
+      "Context-based adaptation through delta updates is more efficient than full prompt rewriting or weight updates"
+    ],
+    "themes": [
+      "self-improving AI systems",
+      "context management and evolution",
+      "automated prompt engineering",
+      "agent architectures and design patterns",
+      "efficient inference-time adaptation"
+    ],
+    "related_to": [
+      "context rot and degradation",
+      "agent design patterns",
+      "recursive language models",
+      "meta-learning",
+      "prompt engineering techniques",
+      "multi-agent systems",
+      "retrieval-augmented generation",
+      "long-context models",
+      "test-time compute optimization",
+      "continual learning",
+      "memory-augmented neural networks"
+    ]
+  },
+  "context-graphs-ais-trillion-dollar-opportunity.md": {
+    "key_concepts": [
+      "context graphs",
+      "decision traces",
+      "systems of agents",
+      "systems of record",
+      "AI agents",
+      "orchestration layer",
+      "exception handling",
+      "precedent capture",
+      "cross-system synthesis",
+      "enterprise automation"
+    ],
+    "main_claims": [
+      "The next trillion-dollar enterprise platforms will be built by capturing decision traces rather than adding AI to existing systems of record",
+      "Systems of agents startups have structural advantage because they sit in the orchestration path where decisions happen",
+      "Context graphs become the real source of truth for autonomous agents by preserving not just what happened but why it was allowed to happen",
+      "Incumbent systems cannot build this capability because they are siloed and only capture current state, not decision context",
+      "Decision traces compound into queryable graphs that make autonomy auditable and turn exceptions into searchable precedent"
+    ],
+    "themes": [
+      "enterprise software disruption",
+      "AI-native architecture",
+      "decision intelligence",
+      "organizational memory",
+      "autonomous systems"
+    ],
+    "related_to": [
+      "AI observability",
+      "enterprise data architecture",
+      "workflow automation",
+      "knowledge management systems",
+      "compliance and auditability",
+      "multi-agent systems",
+      "ontology engineering",
+      "business process management",
+      "venture capital thesis",
+      "digital transformation"
+    ]
+  },
+  "context-rot-how-increasing-input-tokens-impacts-llm-performance.md": {
+    "key_concepts": [
+      "context rot",
+      "retrieval accuracy degradation",
+      "context length scaling",
+      "attention mechanisms",
+      "context curation",
+      "model failure modes",
+      "shuffled text performance",
+      "semantic similarity",
+      "RAG optimization"
+    ],
+    "main_claims": [
+      "LLM retrieval accuracy degrades as context length increases even for simple tasks",
+      "Shuffled text counterintuitively outperforms logically organized text for retrieval",
+      "Different model families exhibit distinct failure patterns under context pressure",
+      "Context curation matters more than context window capacity",
+      "Lower semantic similarity between query and target accelerates performance decline"
+    ],
+    "themes": [
+      "scaling limitations",
+      "performance degradation",
+      "context engineering",
+      "model evaluation",
+      "information retrieval"
+    ],
+    "related_to": [
+      "recursive language models",
+      "agent design patterns",
+      "multi-agent systems",
+      "context graphs",
+      "proactive context management",
+      "agentic context engineering",
+      "test-time compute",
+      "retrieval-augmented generation",
+      "long-horizon reasoning",
+      "mechanistic interpretability"
+    ]
+  },
+  "dont-build-multi-agents.md": {
+    "key_concepts": [
+      "multi-agent systems",
+      "distributed decision-making",
+      "context sharing",
+      "single-threaded agents",
+      "context compression",
+      "agent architecture",
+      "decision continuity",
+      "subagents",
+      "context engineering"
+    ],
+    "main_claims": [
+      "Multi-agent architectures fail due to distributed decision-making without shared context, not coordination overhead",
+      "Parallel agents make independent decisions that create irreconcilable conflicts when their outputs must be merged",
+      "Single-threaded agents with continuous context should be the default approach",
+      "Context compression is preferable to fragmenting context across multiple agents for long tasks",
+      "Production systems have already converged on using subagents only for read-only tasks"
+    ],
+    "themes": [
+      "agent system design principles",
+      "context management in AI systems",
+      "distributed vs centralized decision-making",
+      "production AI system architecture",
+      "scalability vs coherence tradeoffs"
+    ],
+    "related_to": [
+      "agent design patterns",
+      "context window limitations",
+      "LLM architecture decisions",
+      "software development automation",
+      "AI system coordination",
+      "recursive language models",
+      "context graphs",
+      "agent communication protocols",
+      "model capability scaling",
+      "production AI deployment"
+    ]
+  },
+  "executable-code-actions-elicit-better-llm-agents.md": {
+    "key_concepts": [
+      "CodeAct framework",
+      "executable Python code actions",
+      "LLM agents",
+      "self-debugging",
+      "multi-turn interaction",
+      "Python interpreter integration",
+      "tool composition",
+      "CodeActInstruct dataset",
+      "agent action spaces"
+    ],
+    "main_claims": [
+      "LLM agents perform significantly better when expressing actions as executable Python code rather than JSON or text formats",
+      "Code provides superior control flow, variable reuse, and access to Python ecosystem compared to structured formats",
+      "CodeAct achieves up to 20% higher success rates on complex multi-tool tasks through dynamic self-debugging",
+      "Agents can autonomously correct errors through multi-turn feedback loops with live code execution",
+      "Small models fine-tuned on CodeAct data generalize to other action formats while maintaining general capabilities"
+    ],
+    "themes": [
+      "agent architecture design",
+      "code generation and execution",
+      "self-correction and error recovery",
+      "tool integration and composition",
+      "benchmark evaluation and comparison"
+    ],
+    "related_to": [
+      "agent design patterns",
+      "multi-agent systems",
+      "recursive language models",
+      "tool use in LLMs",
+      "code-based reasoning",
+      "reinforcement learning from feedback",
+      "long-horizon planning",
+      "context management",
+      "sandboxing and AI safety",
+      "fine-tuning for specialized tasks"
+    ]
+  },
+  "how-to-build-a-context-graph.md": {
+    "key_concepts": [
+      "context graphs",
+      "event clock vs state clock",
+      "agent trajectories",
+      "informed walks",
+      "world models",
+      "decision traces",
+      "organizational intelligence",
+      "structural embeddings",
+      "counterfactual reasoning",
+      "fragmentation tax"
+    ],
+    "main_claims": [
+      "Organizations pay a hidden fragmentation tax due to discarded decision reasoning and lack of event clock capture",
+      "Agent trajectories through problem-solving naturally discover organizational structure without pre-defined ontologies",
+      "Context graphs with sufficient accumulated structure become simulatable organizational world models",
+      "Simulation capability (counterfactual reasoning) is the true test of a context graph, not just retrieval",
+      "Expanding world models may be more economically viable than solving continual learning for transformative AI"
+    ],
+    "themes": [
+      "organizational knowledge systems",
+      "AI agent design and deployment",
+      "graph representation learning",
+      "temporal data architecture",
+      "emergent structure discovery"
+    ],
+    "related_to": [
+      "knowledge management systems",
+      "graph embeddings and node2vec",
+      "agent-based systems",
+      "organizational decision-making",
+      "world model learning",
+      "continual learning alternatives",
+      "systems of record limitations",
+      "inference-time compute",
+      "enterprise AI deployment",
+      "temporal databases and event sourcing"
+    ]
+  },
+  "learning-the-bitter-lesson.md": {
+    "key_concepts": [
+      "bitter lesson",
+      "AI scaffolding",
+      "architectural debt",
+      "LLM applications",
+      "multi-agent systems",
+      "structure removal",
+      "computation scaling",
+      "orchestrator patterns"
+    ],
+    "main_claims": [
+      "Hand-crafted scaffolding around LLMs becomes a bottleneck as model capabilities improve",
+      "General methods leveraging computation consistently outperform domain-specific approaches in AI",
+      "AI engineering systems should be designed with explicitly removable structure",
+      "Complex multi-agent architectures will likely collapse into simpler designs as models improve",
+      "Framework choices should expose low-level primitives rather than lock in rigid patterns"
+    ],
+    "themes": [
+      "evolutionary architecture",
+      "technical debt management",
+      "AI system design principles",
+      "computational scaling effects",
+      "abstraction layer optimization"
+    ],
+    "related_to": [
+      "agent architecture patterns",
+      "LLM capability evolution",
+      "software engineering practices",
+      "machine learning system design",
+      "technical framework selection",
+      "AI product development",
+      "computational complexity theory",
+      "system refactoring strategies"
+    ]
+  },
+  "long-live-systems-of-record.md": {
+    "key_concepts": [
+      "systems of record",
+      "AI agents",
+      "data contracts",
+      "semantic definitions",
+      "enterprise data architecture",
+      "control plane",
+      "truth registries",
+      "agentic orchestration",
+      "metric definitions",
+      "entity schemas"
+    ],
+    "main_claims": [
+      "AI agents amplify data problems rather than solving them, making accurate systems of record more critical",
+      "Enterprise truth is inherently fractured across departments, requiring explicit semantic contracts for agents",
+      "A new three-layer architecture emerges: data layer as truth registry, operational layer as state machines, and control plane defining metrics",
+      "The value will accrue to whoever controls metric definitions and entity schemas, not necessarily data storage",
+      "Successful AI-native applications orchestrate workflows across existing platforms rather than replacing them"
+    ],
+    "themes": [
+      "enterprise software evolution",
+      "AI-driven workflow automation",
+      "data governance and architecture",
+      "business value creation",
+      "technology platform strategy"
+    ],
+    "related_to": [
+      "context graphs",
+      "agent design patterns",
+      "multi-agent systems",
+      "ontology management",
+      "data warehousing",
+      "enterprise SaaS",
+      "API-first architecture",
+      "workflow orchestration",
+      "business intelligence",
+      "data quality management"
+    ]
+  },
+  "recursive-language-models.md": {
+    "key_concepts": [
+      "recursive language models",
+      "context decomposition",
+      "inference-time scaling",
+      "context rot",
+      "REPL interaction",
+      "autonomous context management",
+      "long-context processing",
+      "emergent decomposition strategies"
+    ],
+    "main_claims": [
+      "RLMs sidestep context rot by never exposing full context to any single call, instead allowing models to interact with context through programmable interfaces",
+      "GPT-5-mini with RLM outperformed GPT-5 by 34 points on long-context benchmarks at similar cost through intelligent context decomposition",
+      "Models develop sophisticated decomposition strategies (peeking, grepping, partitioning) without explicit training for recursive reasoning",
+      "Inference-time context management may be more tractable than architectural changes for handling massive contexts",
+      "RLMs represent a new inference-time scaling axis complementary to chain-of-thought and other reasoning approaches"
+    ],
+    "themes": [
+      "inference-time optimization",
+      "autonomous reasoning strategies",
+      "context management techniques",
+      "emergent computational behaviors",
+      "scalable AI architectures"
+    ],
+    "related_to": [
+      "chain-of-thought reasoning",
+      "retrieval-augmented generation",
+      "multi-agent systems",
+      "context window limitations",
+      "program synthesis",
+      "memory management in AI",
+      "reasoning under constraints",
+      "hierarchical problem decomposition",
+      "tool-using AI agents",
+      "computational scaling laws"
+    ]
+  },
+  "sleep-time-compute-beyond-inference-scaling-at-test-time.md": {
+    "key_concepts": [
+      "sleep-time compute",
+      "test-time compute",
+      "context preprocessing",
+      "inference scaling",
+      "query predictability",
+      "compute amortization",
+      "two-phase decomposition",
+      "Pareto frontier optimization"
+    ],
+    "main_claims": [
+      "LLMs can preprocess context before queries arrive to reduce test-time compute by ~5× while maintaining equivalent accuracy",
+      "Sleep-time compute effectiveness correlates strongly with query predictability from context",
+      "Multi-query scenarios enable amortization, reducing average compute per query by 2.5× when 10 queries share preprocessed context",
+      "Sleep-time compute shifts the Pareto frontier, achieving accuracy levels unreachable by test-time scaling alone within practical budgets",
+      "The approach works best for structured domains like math and code rather than open-ended conversations"
+    ],
+    "themes": [
+      "computational efficiency optimization",
+      "inference-time scaling strategies",
+      "asynchronous vs synchronous processing",
+      "resource allocation trade-offs",
+      "context management and preprocessing"
+    ],
+    "related_to": [
+      "context rot and token length impacts",
+      "recursive language models",
+      "agent design patterns",
+      "retrieval augmented generation",
+      "test-time training",
+      "model parameter distillation",
+      "multi-turn dialogue systems",
+      "software engineering automation",
+      "mathematical reasoning benchmarks",
+      "compute budget optimization"
+    ]
+  },
+  "the-bitter-lesson.md": {
+    "key_concepts": [
+      "bitter lesson",
+      "general methods",
+      "computational scaling",
+      "search and learning",
+      "domain knowledge",
+      "meta-methods",
+      "Moore's law",
+      "hand-crafted systems"
+    ],
+    "main_claims": [
+      "General methods that leverage computation consistently outperform hand-crafted domain-specific approaches",
+      "Building human knowledge into AI systems provides short-term gains but prevents long-term scaling",
+      "Search and learning are the two fundamental meta-methods that scale with computation",
+      "AI should focus on building discovery processes rather than encoding human discoveries",
+      "The pattern of computation beating knowledge repeats across all major AI domains"
+    ],
+    "themes": [
+      "computational scaling vs human expertise",
+      "meta-learning and discovery processes",
+      "historical patterns in AI development",
+      "psychological resistance to simple solutions",
+      "long-term vs short-term optimization trade-offs"
+    ],
+    "related_to": [
+      "deep learning",
+      "reinforcement learning",
+      "neural architecture search",
+      "AutoML",
+      "self-supervised learning",
+      "foundation models",
+      "scaling laws",
+      "compute-optimal training",
+      "emergent capabilities",
+      "AI alignment and capabilities",
+      "machine learning theory"
+    ]
+  },
+  "the-context-graph-manifesto.md": {
+    "key_concepts": [
+      "context graphs",
+      "triples-based data model",
+      "RDF (Resource Description Framework)",
+      "property graphs",
+      "ontologies",
+      "GraphRAG",
+      "structured context",
+      "temporal relationships",
+      "semantic web"
+    ],
+    "main_claims": [
+      "Context graphs are triples-based data models optimized for AI that go beyond traditional RAG",
+      "LLMs can read and understand structured formats like RDF and Cypher, and structure itself improves performance despite token overhead",
+      "Structured context formats outperform simpler representations like CSVs or bullet points in LLM responses",
+      "AI systems should build on existing graph algorithms and ontology frameworks rather than discarding them",
+      "Context graphs enable progression toward autonomous learning systems that adapt retrieval strategies to novel data types"
+    ],
+    "themes": [
+      "AI infrastructure evolution",
+      "knowledge representation",
+      "information retrieval optimization",
+      "semantic web revival",
+      "autonomous learning systems"
+    ],
+    "related_to": [
+      "knowledge graphs",
+      "vector databases",
+      "retrieval-augmented generation (RAG)",
+      "large language models (LLMs)",
+      "graph databases",
+      "Neo4j",
+      "Apache Cassandra",
+      "Schema.org",
+      "OpenCypher",
+      "quantum computing",
+      "enterprise data architecture",
+      "agent design patterns",
+      "temporal data modeling",
+      "interoperability standards"
+    ]
+  },
+  "what-everyone-is-getting-wrong-about-context.md": {
+    "key_concepts": [
+      "context graph",
+      "data selection",
+      "provenance",
+      "third-party integrations",
+      "runtime coordination",
+      "cached vs live data",
+      "permission enforcement",
+      "context tiering",
+      "API rate limits",
+      "enterprise AI"
+    ],
+    "main_claims": [
+      "Most context graph discussions miss the hard engineering problem of coordinating third-party systems with auth models and rate limits",
+      "The real value lies in selection logic that determines what data to fetch and when, not in graph structure itself",
+      "A three-tier approach (live API calls, cached snapshots, derived context) optimizes for different use cases and constraints",
+      "Provenance and traceability are essential for production systems to handle debugging and permission changes",
+      "Smart data selection that chooses what NOT to pull prevents expensive, slow systems that make answers worse"
+    ],
+    "themes": [
+      "production engineering challenges",
+      "data orchestration and selection",
+      "enterprise system integration",
+      "performance vs accuracy tradeoffs",
+      "security and permission management"
+    ],
+    "related_to": [
+      "knowledge graphs",
+      "RAG systems",
+      "enterprise data architecture",
+      "API design patterns",
+      "caching strategies",
+      "authentication and authorization",
+      "LLM system design",
+      "real-time data processing",
+      "system observability",
+      "agent architectures"
+    ]
+  },
+  "what-the-ontology-debate-gets-wrong.md": {
+    "key_concepts": [
+      "ontology debate",
+      "prescribed vs learned ontologies",
+      "Schema.org",
+      "temporal validity",
+      "decision traces",
+      "fact resolution",
+      "context graphs",
+      "agent infrastructure",
+      "bootstrap problem",
+      "semantic web"
+    ],
+    "main_claims": [
+      "The prescribed vs learned ontology debate is a false dichotomy that ignores existing production-ready standards",
+      "Entity ontologies are largely solved by standards like Schema.org and Microsoft Common Data Model",
+      "Palantir's expense comes from building bespoke models rather than leveraging existing standards",
+      "The genuinely unsolved problems are temporal validity, decision traces, and fact resolution",
+      "You need foundational context before agents can run effectively to generate learned ontologies"
+    ],
+    "themes": [
+      "enterprise knowledge management",
+      "AI infrastructure architecture",
+      "standardization vs customization",
+      "temporal data modeling",
+      "organizational intelligence"
+    ],
+    "related_to": [
+      "knowledge graphs",
+      "CRM systems",
+      "semantic web technologies",
+      "agent orchestration",
+      "enterprise data architecture",
+      "RDF and JSON-LD",
+      "organizational learning",
+      "business process automation",
+      "data lineage",
+      "graph databases"
+    ]
+  },
+  "wtf-is-a-context-graph.md": {
+    "key_concepts": [
+      "context graph",
+      "decision traces",
+      "AI agents",
+      "systems of record",
+      "event clock vs state clock",
+      "ontology debate",
+      "flywheel model",
+      "coordination and selection",
+      "temporal layer",
+      "knowledge graphs"
+    ],
+    "main_claims": [
+      "Context graphs are not static data structures but compounding flywheels that capture decision traces connecting data to action",
+      "Current systems of record lack the event clock needed by AI agents, creating a trillion-dollar opportunity in decision trace capture",
+      "The ontology debate is solved by adopting existing standards as foundations rather than building from scratch or learning everything",
+      "The real hard problem is coordination and selection - determining what NOT to show agents to avoid information overload",
+      "Different expert definitions describe different layers of the same system rather than competing concepts"
+    ],
+    "themes": [
+      "enterprise AI transformation",
+      "data infrastructure evolution",
+      "human-to-agent workflow transition",
+      "knowledge representation and retrieval",
+      "system design and architecture"
+    ],
+    "related_to": [
+      "knowledge management systems",
+      "enterprise data architecture",
+      "AI agent frameworks",
+      "semantic web technologies",
+      "business process automation",
+      "data warehousing and lakehouses",
+      "temporal databases",
+      "graph databases",
+      "information retrieval systems",
+      "organizational intelligence",
+      "DevOps and operational intelligence"
+    ]
+  }
+}

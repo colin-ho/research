@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "updated": "2026-01-21T06:14:07Z",
+  "files": {
+    "agent-design-patterns.md": {
+      "hash": "sha256:a1b6216a408402202b420c7999b9987f1edbd77609b98f2fbbb135f40d08a275",
+      "title": "Agent Design Patterns",
+      "tags": [
+        "ai-agents",
+        "design-patterns",
+        "context-management",
+        "claude-code",
+        "mcp",
+        "multi-agent-systems"
+      ],
+      "author": "Lance Martin",
+      "date": "2026-01-20",
+      "publication_date": "2026-01-09",
+      "url": "https://rlancemartin.github.io/2026/01/09/agent_design/"
+    },
+    "agentfold-long-horizon-web-agents-proactive-context-management.md": {
+      "hash": "sha256:e4d8d3f45d355a17572d2bd80dd1f69108dcd6a7d1d8ff5c6862d4819105e6f1",
+      "title": "AgentFold: Long-Horizon Web Agents with Proactive Context Management",
+      "tags": [
+        "agents",
+        "context management",
+        "web agents",
+        "long-horizon tasks",
+        "LLM",
+        "memory",
+        "summarization",
+        "context window"
+      ],
+      "author": null,
+      "date": "2026-01-20",
+      "publication_date": "2025",
+      "url": "https://arxiv.org/html/2510.24699v1"
+    },
+    "agentic-context-engineering.md": {
+      "hash": "sha256:c703d4ee560035162d95c3fdbb420ce3164bb1ac0dbc29f4ced6c1b7bd77cf5c",
+      "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+      "tags": [
+        "context engineering",
+        "LLM agents",
+        "prompt optimization",
+        "self-improvement",
+        "meta-learning"
+      ],
+      "author": null,
+      "date": "2026-01-20",
+      "publication_date": "October 2025",
+      "url": "https://arxiv.org/html/2510.04618v1"
+    },
+    "context-graphs-ais-trillion-dollar-opportunity.md": {
+      "hash": "sha256:b5a3bfab86b16ae6aa7379bd823e3e1fca9a512cd57521edbe2a4bb74b2d6eae",
+      "title": "Context Graphs: AI's Trillion-Dollar Opportunity",
+      "tags": [
+        "ai-agents",
+        "enterprise-software",
+        "systems-of-record",
+        "decision-traces",
+        "context-graphs",
+        "venture-capital"
+      ],
+      "author": "Jaya Gupta, Ashu Garg",
+      "date": "2026-01-20",
+      "publication_date": "2025-12-22",
+      "url": "https://foundationcapital.com/context-graphs-ais-trillion-dollar-opportunity/"
+    },
+    "context-rot-how-increasing-input-tokens-impacts-llm-performance.md": {
+      "hash": "sha256:71bd22acda8fa749a035dead1e318431d3560c7dab9865d27a5188a7b08484ea",
+      "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
+      "tags": [
+        "context-windows",
+        "llm-evaluation",
+        "benchmarks",
+        "retrieval",
+        "attention-mechanisms",
+        "context-engineering"
+      ],
+      "author": "Kelly Hong, Anton Troynikov, Jeff Huber (Chroma)",
+      "date": "2025-01-20",
+      "publication_date": "July 14, 2025",
+      "url": "https://research.trychroma.com/context-rot"
+    },
+    "dont-build-multi-agents.md": {
+      "hash": "sha256:97f99e5ec0b32f4e04dabd13a2bb544e459a2928896159531dcd42d62e25cccf",
+      "title": "Don't Build Multi-Agents",
+      "tags": [
+        "multi-agent systems",
+        "agent architecture",
+        "context engineering",
+        "Devin",
+        "single-agent design"
+      ],
+      "author": "Walden Yan",
+      "date": "2025-01-20",
+      "publication_date": "June 12, 2025",
+      "url": "https://cognition.ai/blog/dont-build-multi-agents"
+    },
+    "executable-code-actions-elicit-better-llm-agents.md": {
+      "hash": "sha256:331b48ce85291a815929db6fcbc2905e8702903b8d2c879d6e40ec9911ae7d2c",
+      "title": "Executable Code Actions Elicit Better LLM Agents",
+      "tags": [
+        "agents",
+        "code-generation",
+        "tool-use",
+        "LLM",
+        "benchmarks",
+        "python",
+        "action-space"
+      ],
+      "author": "Xingyao Wang, Yangyi Chen, Lifan Yuan, Yizhe Zhang, Yunzhu Li, Hao Peng, Heng Ji",
+      "date": "2026-01-20",
+      "publication_date": "February 2024 (ICML 2024)",
+      "url": "https://arxiv.org/abs/2402.01030"
+    },
+    "how-to-build-a-context-graph.md": {
+      "hash": "sha256:b019f98d9f9e668749d61ca5f3a556537eb7f1bcd05b7641950f083679d49a88",
+      "title": "How to Build a Context Graph",
+      "tags": [
+        "context graphs",
+        "agents",
+        "world models",
+        "organizational knowledge",
+        "graph embeddings",
+        "systems design",
+        "decision traces"
+      ],
+      "author": "Animesh Koratana",
+      "date": "2026-01-20",
+      "publication_date": "December 28, 2025",
+      "url": "https://x.com/akoratana/article/2005303231660867619"
+    },
+    "learning-the-bitter-lesson.md": {
+      "hash": "sha256:36cca0c740bf2f91aab0e68f88ab4f9a792f8687217e498bfae9fd47bf58422e",
+      "title": "Learning the Bitter Lesson",
+      "tags": [
+        "ai-engineering",
+        "bitter-lesson",
+        "agent-architecture",
+        "llm-applications",
+        "langgraph"
+      ],
+      "author": "Lance Martin",
+      "date": "2026-01-20",
+      "publication_date": "July 30, 2025",
+      "url": "https://rlancemartin.github.io/2025/07/30/bitter_lesson/"
+    },
+    "long-live-systems-of-record.md": {
+      "hash": "sha256:b51de867a9884b2979412a7a06a7959d37cdb76147f3185087db0e1ce1f9c51e",
+      "title": "Long Live Systems of Record",
+      "tags": [
+        "agents",
+        "enterprise-software",
+        "systems-of-record",
+        "data-architecture",
+        "AI",
+        "SaaS",
+        "venture-capital"
+      ],
+      "author": "Jamin Ball",
+      "date": "2026-01-20",
+      "publication_date": "2025-12-12",
+      "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-121225-long-live"
+    },
+    "recursive-language-models.md": {
+      "hash": "sha256:e4439f6dc56592ba3d7e699b01fe802f9317ef28f9096aa140e8df07b136bb7e",
+      "title": "Recursive Language Models",
+      "tags": [
+        "long-context",
+        "inference-scaling",
+        "recursive-reasoning",
+        "context-management",
+        "LLM-architecture"
+      ],
+      "author": null,
+      "date": "2026-01-20",
+      "publication_date": "October 15, 2025",
+      "url": "https://alexzhang13.github.io/blog/2025/rlm/"
+    },
+    "sleep-time-compute-beyond-inference-scaling-at-test-time.md": {
+      "hash": "sha256:5ecf5e7dbe75cb1a17c2990cb53fcd6872b817e330dbb7acc8231321e6ab09a0",
+      "title": "Sleep-time Compute: Beyond Inference Scaling at Test-time",
+      "tags": [
+        "inference-scaling",
+        "test-time-compute",
+        "context-processing",
+        "LLM-optimization",
+        "reasoning",
+        "amortization"
+      ],
+      "author": "Kevin Lin, Charlie Snell, Yu Wang, Charles Packer, Sarah Wooders, Ion Stoica, Joseph E. Gonzalez (Letta, UC Berkeley)",
+      "date": "2026-01-20",
+      "publication_date": "April 2025",
+      "url": "https://arxiv.org/html/2504.13171v1"
+    },
+    "the-bitter-lesson.md": {
+      "hash": "sha256:1cdcc7f598e7941c2346a7c1866917e302bed66dd10d17c90b76d037df4c7158",
+      "title": "The Bitter Lesson",
+      "tags": [
+        "AI research",
+        "scaling",
+        "search",
+        "learning",
+        "computation",
+        "Moore's law",
+        "meta-methods"
+      ],
+      "author": "Rich Sutton",
+      "date": "2026-01-20",
+      "publication_date": "March 13, 2019",
+      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+    },
+    "the-context-graph-manifesto.md": {
+      "hash": "sha256:6a8ccc1aa1eb3ad665874e021ffa3d2b856613a44c88f339dfce79d7c562db4e",
+      "title": "The Context Graph Manifesto",
+      "tags": [
+        "context-graphs",
+        "knowledge-graphs",
+        "RAG",
+        "LLMs",
+        "ontologies",
+        "RDF",
+        "triplestores",
+        "AI-infrastructure"
+      ],
+      "author": "Mark Sherwood (@TrustSpooky)",
+      "date": "2026-01-20",
+      "publication_date": "January 2025",
+      "url": "https://x.com/trustspooky/article/2006481858289361339"
+    },
+    "what-everyone-is-getting-wrong-about-context.md": {
+      "hash": "sha256:3bde9bd420a3088507ba51a4713b67f4c50c806b7327964425e82ab2eda37e8d",
+      "title": "What Everyone Is Getting Wrong About Context",
+      "tags": [
+        "context-graph",
+        "LLM",
+        "integrations",
+        "RAG",
+        "data-selection",
+        "provenance",
+        "caching",
+        "enterprise-AI"
+      ],
+      "author": "Gil Feig",
+      "date": "2026-01-20",
+      "publication_date": "January 9, 2026",
+      "url": "https://x.com/GilFeig/article/2009683673558462584"
+    },
+    "what-the-ontology-debate-gets-wrong.md": {
+      "hash": "sha256:1b9dc52fdc1290d8a5e36ea26e480321306b9a3b383278dccb661bff60cb3ac9",
+      "title": "What the Ontology Debate Gets Wrong",
+      "tags": [
+        "context-graphs",
+        "ontology",
+        "knowledge-graphs",
+        "enterprise-data",
+        "semantic-web",
+        "agent-infrastructure",
+        "temporal-data"
+      ],
+      "author": "Kirk Marple",
+      "date": "2026-01-20",
+      "publication_date": "2026-01-05",
+      "url": "https://x.com/KirkMarple/article/2008082060817342869"
+    },
+    "wtf-is-a-context-graph.md": {
+      "hash": "sha256:068c0a35f765a67f705f0df21ad67a7db47c46544811621e092ebf6c22c49e91",
+      "title": "WTF is a Context Graph? A Guide to the Trillion-Dollar Problem",
+      "tags": [
+        "context graphs",
+        "AI agents",
+        "systems of record",
+        "knowledge graphs",
+        "decision traces",
+        "world models",
+        "enterprise AI",
+        "data infrastructure"
+      ],
+      "author": "@parcadei",
+      "date": "2026-01-20",
+      "publication_date": "2026-01-20",
+      "url": "https://x.com/parcadei/article/2013713799719559480"
+    }
+  }
+}

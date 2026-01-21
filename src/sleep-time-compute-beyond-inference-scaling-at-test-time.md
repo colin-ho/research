@@ -56,15 +56,13 @@ The authors note several open directions: optimal allocation of compute between 
 
 ## Related Notes
 
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Sleep-time preprocessing may reduce effective context length at test time, mitigating rot
-- [Recursive Language Models](./recursive-language-models.md) — Both are inference-time scaling axes; RLMs decompose context at query time, sleep-time preprocesses beforehand
-- [Agent Design Patterns](./agent-design-patterns.md) — Sleep-time compute complements production patterns; agents could preprocess before user sessions
-- [The Bitter Lesson](./the-bitter-lesson.md) — Another instance of computation beating hand-crafted solutions: let models preprocess rather than engineer retrieval
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Sleep-time preprocessing may reduce need for hand-crafted retrieval pipelines
-- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Complementary timing: sleep-time preprocesses before queries, AgentFold manages runtime context
-- [Agentic Context Engineering](./agentic-context-engineering.md) — Both amortize work across queries; sleep-time preprocesses, ACE accumulates insights
-- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — Sleep-time could contribute to world models through preprocessing inference
-
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — words:0.26, related:0.11 (score: 0.16)
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — words:0.22, related:0.11 (score: 0.14)
+- [Recursive Language Models](./recursive-language-models.md) — words:0.21 (score: 0.14)
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](./agentic-context-engineering.md) — words:0.19, related:0.11 (score: 0.12)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.17, related:0.11 (score: 0.11)
+- [Executable Code Actions Elicit Better LLM Agents](./executable-code-actions-elicit-better-llm-agents.md) — related:0.11 (score: 0.08)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — related:0.05 (score: 0.06)
 ---
 
 ## Open Questions

@@ -66,14 +66,14 @@ The safety implications of code-executing agents require attention. The paper ac
 
 ## Related Notes
 
-- [Agent Design Patterns](./agent-design-patterns.md) — Cites CodeAct directly for multi-layer action space pattern; code-based actions explain why production agents use few tools
-- [Recursive Language Models](./recursive-language-models.md) — Both use code/REPL as the interface for agent actions; RLMs extend this to context decomposition
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — CodeAct exemplifies the bitter lesson: leveraging models' existing code knowledge rather than hand-crafting tool schemas
-- [The Bitter Lesson](./the-bitter-lesson.md) — Foundational thesis that CodeAct instantiates: general methods (code) beat hand-crafted schemas
-- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — CodeAct's self-debugging loop maintains decision continuity, supporting single-threaded agent designs
-- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Both address long-horizon agent execution; CodeAct through self-debugging, AgentFold through context management
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Multi-turn self-debugging adds context but enables recovery; shows tradeoff between context growth and error correction
-
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — words:0.20, tag:0.15, related:0.18 (score: 0.15)
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — words:0.17, related:0.18 (score: 0.12)
+- [Agent Design Patterns](./agent-design-patterns.md) — words:0.16, related:0.05 (score: 0.10)
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](./agentic-context-engineering.md) — words:0.15, related:0.17 (score: 0.10)
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.16, related:0.11 (score: 0.10)
+- [Recursive Language Models](./recursive-language-models.md) — related:0.05 (score: 0.08)
+- [Sleep-time Compute: Beyond Inference Scaling at Test-time](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — related:0.11 (score: 0.08)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — related:0.11 (score: 0.08)
 ---
 
 ## Open Questions

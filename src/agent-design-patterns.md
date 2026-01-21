@@ -80,17 +80,16 @@ Agents improve by reflecting on trajectories, distilling into memories/skills st
 
 ## Related Notes
 
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — The framing that these patterns are temporary scaffolding; same author exploring the tension between shipping now and scaling later
-- [The Bitter Lesson](./the-bitter-lesson.md) — The foundational argument this post positions itself against: current hand-crafted patterns vs future learned context management
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Cited directly as empirical motivation for context offloading and isolation patterns
-- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Cited directly; informs the sub-agent isolation pattern and its limitations
-- [Recursive Language Models](./recursive-language-models.md) — Cited as evidence that models can learn their own context management, supporting the bitter lesson trajectory
-- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Cited directly for multi-layer action space pattern; shows why code-based actions reduce tool count
-- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Implements learned context offloading through multi-scale folding operations
-- [Agentic Context Engineering](./agentic-context-engineering.md) — Delta-based context evolution as alternative to the static patterns described here
-- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Asynchronous context preprocessing as complement to runtime context management patterns
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — Decision trace capture as the durable infrastructure that persists regardless of which patterns evolve
-
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — words:0.22, related:0.05 (score: 0.13)
+- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — words:0.18, concept:0.06 (score: 0.12)
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — words:0.17, concept:0.05, related:0.05 (score: 0.12)
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](./agentic-context-engineering.md) — words:0.18 (score: 0.11)
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — words:0.15, concept:0.06, related:0.05 (score: 0.10)
+- [Executable Code Actions Elicit Better LLM Agents](./executable-code-actions-elicit-better-llm-agents.md) — words:0.16, related:0.05 (score: 0.10)
+- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — words:0.16 (score: 0.10)
+- [Recursive Language Models](./recursive-language-models.md) — concept:0.06, related:0.11 (score: 0.09)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — related:0.05 (score: 0.07)
+- [The Bitter Lesson](./the-bitter-lesson.md) — concept:0.06 (score: 0.06)
 ---
 
 ## Open Questions

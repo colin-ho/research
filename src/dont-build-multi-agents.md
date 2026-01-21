@@ -57,16 +57,16 @@ Multi-agent collaboration will emerge naturally as single-threaded agents improv
 
 ## Related Notes
 
-- [Agent Design Patterns](./agent-design-patterns.md) — Cites this post directly; discusses sub-agent isolation as production pattern while noting coordination challenges
-- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Empirical basis for why context compression is preferable to fragmenting context across agents
-- [Recursive Language Models](./recursive-language-models.md) — Alternative approach: recursive decomposition that maintains decision continuity through a root model
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Both discuss how multi-agent may emerge naturally as models improve, but isn't the right default today
-- [The Bitter Lesson](./the-bitter-lesson.md) — Multi-agent complexity may be temporary scaffolding that disappears as single models become more capable
-- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — CodeAct's self-debugging loop maintains decision continuity, supporting single-threaded designs
-- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — Decision trace capture becomes harder with distributed agents; reinforces single-threaded preference
-- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Context compression through learned folding as alternative to multi-agent parallelism
-- [Agentic Context Engineering](./agentic-context-engineering.md) — Delta-based evolution operates on single-agent context; would need adaptation for multi-agent
-
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](./agentfold-long-horizon-web-agents-proactive-context-management.md) — words:0.21, related:0.18 (score: 0.14)
+- [Context Rot: How Increasing Input Tokens Impacts LLM Performance](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — words:0.21, related:0.18 (score: 0.14)
+- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — words:0.21, concept:0.06 (score: 0.14)
+- [Agent Design Patterns](./agent-design-patterns.md) — words:0.22, related:0.05 (score: 0.13)
+- [What Everyone Is Getting Wrong About Context](./what-everyone-is-getting-wrong-about-context.md) — words:0.19 (score: 0.11)
+- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](./agentic-context-engineering.md) — words:0.16, tag:0.11, related:0.11 (score: 0.11)
+- [Sleep-time Compute: Beyond Inference Scaling at Test-time](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — words:0.17, related:0.11 (score: 0.11)
+- [Long Live Systems of Record](./long-live-systems-of-record.md) — words:0.16, related:0.11 (score: 0.10)
+- [Executable Code Actions Elicit Better LLM Agents](./executable-code-actions-elicit-better-llm-agents.md) — words:0.16, related:0.11 (score: 0.10)
+- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — words:0.17 (score: 0.10)
 ---
 
 ## Open Questions

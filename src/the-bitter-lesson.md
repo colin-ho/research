@@ -59,12 +59,8 @@ The field hasn't fully internalized this lesson—"we are continuing to make the
 
 ## Related Notes
 
-- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Applies this essay's thesis to AI engineering practices, showing how LLM scaffolding follows the same pattern
-- [Agent Design Patterns](./agent-design-patterns.md) — Explicitly references the bitter lesson as context for why current hand-crafted patterns may become obsolete
-- [Recursive Language Models](./recursive-language-models.md) — Exemplifies the bitter lesson: letting models discover context strategies vs hand-crafting retrieval
-- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Models learn folding policies rather than following hand-coded summarization rules
-- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Leverages models' existing code knowledge rather than hand-crafting action schemas
-
+- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — words:0.15, concept:0.07 (score: 0.10)
+- [Agent Design Patterns](./agent-design-patterns.md) — concept:0.06 (score: 0.06)
 ---
 
 ## Open Questions
