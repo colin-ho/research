@@ -57,6 +57,14 @@ The field hasn't fully internalized this lesson—"we are continuing to make the
 
 ---
 
+## Related Notes
+
+- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Applies this essay's thesis to AI engineering practices, showing how LLM scaffolding follows the same pattern
+- [Agent Design Patterns](./agent-design-patterns.md) — Explicitly references the bitter lesson as context for why current hand-crafted patterns may become obsolete
+- [Recursive Language Models](./recursive-language-models.md) — Exemplifies the bitter lesson: letting models discover context strategies vs hand-crafting retrieval
+
+---
+
 ## Open Questions
 
 - Are there domains where the bitter lesson doesn't apply?

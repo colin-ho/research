@@ -78,6 +78,15 @@ Trajectory suggests progressively simpler architectures. Today's multi-agent sys
 
 ---
 
+## Related Notes
+
+- [The Bitter Lesson](./the-bitter-lesson.md) — The foundational 2019 essay by Rich Sutton that this post applies to AI engineering practices
+- [Agent Design Patterns](./agent-design-patterns.md) — The production patterns discussed here, explicitly framed as temporary scaffolding per the bitter lesson
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both predict multi-agent architectures will simplify as models improve; current complexity is scaffolding
+- [Recursive Language Models](./recursive-language-models.md) — Example of models learning their own context management, validating the bitter lesson trajectory
+
+---
+
 ## Open Questions
 
 - How to balance immediate need for structure (to ship) against accrued architectural debt?

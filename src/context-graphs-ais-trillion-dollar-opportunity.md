@@ -74,6 +74,13 @@ The feedback loop is what makes this compound: captured decision traces become s
 
 ---
 
+## Related Notes
+
+- [Agent Design Patterns](./agent-design-patterns.md) — The production patterns agents use today; context graphs would capture the decision traces these patterns generate
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Decision trace capture becomes harder with distributed agents; supports single-threaded designs where decisions are centralized
+
+---
+
 ## Open Questions
 
 - How will context graphs handle the tension between decision auditability and privacy/compliance requirements (GDPR, data retention)?

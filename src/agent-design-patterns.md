@@ -78,6 +78,16 @@ Agents improve by reflecting on trajectories, distilling into memories/skills st
 
 ---
 
+## Related Notes
+
+- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — The framing that these patterns are temporary scaffolding; same author exploring the tension between shipping now and scaling later
+- [The Bitter Lesson](./the-bitter-lesson.md) — The foundational argument this post positions itself against: current hand-crafted patterns vs future learned context management
+- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Cited directly as empirical motivation for context offloading and isolation patterns
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Cited directly; informs the sub-agent isolation pattern and its limitations
+- [Recursive Language Models](./recursive-language-models.md) — Cited as evidence that models can learn their own context management, supporting the bitter lesson trajectory
+
+---
+
 ## Open Questions
 
 - How will models learn to self-manage context?

@@ -59,6 +59,14 @@ Models couldn't reliably copy repeated text at length. Failure modes: early stop
 
 ---
 
+## Related Notes
+
+- [Recursive Language Models](./recursive-language-models.md) — Proposes inference-time decomposition as a solution to the context rot problem documented here
+- [Agent Design Patterns](./agent-design-patterns.md) — Cites this research directly; context rot motivates several production patterns like offloading and sub-agent isolation
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both papers inform why context curation matters more than context capacity
+
+---
+
 ## Open Questions
 
 - What attention patterns explain the shuffled-text advantage?

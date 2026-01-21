@@ -11,8 +11,6 @@ This skill analyzes all distilled markdown files in `/src` and adds a "Related N
 ## When to Use
 
 - When the user explicitly invokes `/connect`
-- After distilling multiple articles to create a connected knowledge base
-- When adding new notes to update relationships across all files
 
 ## Instructions
 

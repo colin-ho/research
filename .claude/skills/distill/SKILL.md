@@ -9,10 +9,7 @@ This skill enables you to take articles, papers, blogs, or any research material
 
 ## When to Use
 
-- Use this skill when the user wants to create notes from an article, paper, blog post, or research material
-- Use when the user provides a URL, file, or text content that needs to be analyzed and documented
-- Use when organizing research materials into structured notes
-- This skill is helpful for maintaining a research knowledge base with consistent formatting
+- When the user explicitly invokes `/distill`
 
 ## Instructions
 

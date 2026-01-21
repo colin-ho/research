@@ -55,6 +55,15 @@ Multi-agent collaboration will emerge naturally as single-threaded agents improv
 
 ---
 
+## Related Notes
+
+- [Agent Design Patterns](./agent-design-patterns.md) — Cites this post directly; discusses sub-agent isolation as production pattern while noting coordination challenges
+- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Empirical basis for why context compression is preferable to fragmenting context across agents
+- [Recursive Language Models](./recursive-language-models.md) — Alternative approach: recursive decomposition that maintains decision continuity through a root model
+- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Both discuss how multi-agent may emerge naturally as models improve, but isn't the right default today
+
+---
+
 ## Open Questions
 
 - How should context compression models be trained?

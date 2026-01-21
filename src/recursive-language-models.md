@@ -112,6 +112,15 @@ Related approaches:
 
 ---
 
+## Related Notes
+
+- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Empirical evidence for the performance degradation that RLMs sidestep through decomposition
+- [Agent Design Patterns](./agent-design-patterns.md) — Discusses context offloading and sub-agent isolation as production patterns; RLMs offer a complementary inference-time approach
+- [The Bitter Lesson](./the-bitter-lesson.md) — RLMs exemplify letting models discover their own context strategies rather than hand-crafting retrieval pipelines
+- [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both address context fragmentation; RLMs use recursive calls while maintaining decision continuity
+
+---
+
 ## Open Questions
 
 - How much improvement from models trained specifically for recursive decomposition?
