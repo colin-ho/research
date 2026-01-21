@@ -29,7 +29,7 @@ When distilling an article, follow these steps:
 
 2. **Create the Distilled Note**
    - Use the markdown template structure provided below
-   - Create the file in the appropriate topic subdirectory (e.g., `coding_agents/`)
+   - Create the file in `/src` directory.
    - Use a sanitized filename based on the article title (remove special characters, use hyphens for spaces)
    - If a file with the same name exists, append a timestamp
 
@@ -150,7 +150,7 @@ Use the following markdown template:
 If the user asks you to distill an article about "Agent Design Patterns", you would:
 1. Read/analyze the article content
 2. Extract all relevant information including all hyperlinks
-3. Create a file like `coding_agents/agent-design-patterns.md`
+3. Create a file like `src/agent-design-patterns.md`
 4. Write a Core Takeaway that answers what/why/so-what in 2-4 sentences
 5. Expand into a fuller Summary
 6. Structure Key Points as subsections with prose and integrated inline links
