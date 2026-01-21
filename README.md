@@ -22,14 +22,14 @@ data/
 
 Run:
 ```bash
-python main.py <url> [--title=TITLE]
+uv run main.py <url> [--title=TITLE]
 ```
 
 **Examples:**
 ```bash
-python main.py https://example.com/article
-python main.py https://youtube.com/watch?v=ABC123 --title="AI Agents Talk"
-python main.py https://x.com/user/status/123 --force  # Re-process if already exists
+uv run main.py https://example.com/article
+uv run main.py https://youtube.com/watch?v=ABC123 --title="AI Agents Talk"
+uv run main.py https://x.com/user/status/123 --force  # Re-process if already exists
 ```
 
 The pipeline will:
