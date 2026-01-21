@@ -61,9 +61,11 @@ Multi-agent collaboration will emerge naturally as single-threaded agents improv
 - [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Empirical basis for why context compression is preferable to fragmenting context across agents
 - [Recursive Language Models](./recursive-language-models.md) — Alternative approach: recursive decomposition that maintains decision continuity through a root model
 - [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Both discuss how multi-agent may emerge naturally as models improve, but isn't the right default today
+- [The Bitter Lesson](./the-bitter-lesson.md) — Multi-agent complexity may be temporary scaffolding that disappears as single models become more capable
 - [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — CodeAct's self-debugging loop maintains decision continuity, supporting single-threaded designs
-- [Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md) — Decision trace capture becomes harder with distributed agents; reinforces single-threaded preference
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — Decision trace capture becomes harder with distributed agents; reinforces single-threaded preference
 - [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Context compression through learned folding as alternative to multi-agent parallelism
+- [Agentic Context Engineering](./agentic-context-engineering.md) — Delta-based evolution operates on single-agent context; would need adaptation for multi-agent
 
 ---
 

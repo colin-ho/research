@@ -85,9 +85,10 @@ Trajectory suggests progressively simpler architectures. Today's multi-agent sys
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both predict multi-agent architectures will simplify as models improve; current complexity is scaffolding
 - [Recursive Language Models](./recursive-language-models.md) — Example of models learning their own context management, validating the bitter lesson trajectory
 - [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Exemplifies the bitter lesson: leveraging models' code knowledge rather than hand-crafting action schemas
-- [Context Graphs](./context-graphs-ais-trillion-dollar-opportunity.md) — Both discuss temporary scaffolding; context graphs persist decision traces regardless of how agent architectures evolve
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — Both discuss temporary scaffolding; context graphs persist decision traces regardless of how agent architectures evolve
 - [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Models learn folding policies rather than following hand-coded rules, supporting the bitter lesson thesis
 - [Agentic Context Engineering](./agentic-context-engineering.md) — Delta-based context evolution shows models improving their own prompts, another bitter lesson instantiation
+- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Another inference-time scaling axis that may reduce need for hand-crafted retrieval pipelines
 
 ---
 

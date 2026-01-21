@@ -60,6 +60,10 @@ The authors note several open directions: optimal allocation of compute between 
 - [Recursive Language Models](./recursive-language-models.md) — Both are inference-time scaling axes; RLMs decompose context at query time, sleep-time preprocesses beforehand
 - [Agent Design Patterns](./agent-design-patterns.md) — Sleep-time compute complements production patterns; agents could preprocess before user sessions
 - [The Bitter Lesson](./the-bitter-lesson.md) — Another instance of computation beating hand-crafted solutions: let models preprocess rather than engineer retrieval
+- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Sleep-time preprocessing may reduce need for hand-crafted retrieval pipelines
+- [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Complementary timing: sleep-time preprocesses before queries, AgentFold manages runtime context
+- [Agentic Context Engineering](./agentic-context-engineering.md) — Both amortize work across queries; sleep-time preprocesses, ACE accumulates insights
+- [How to Build a Context Graph](./how-to-build-a-context-graph.md) — Sleep-time could contribute to world models through preprocessing inference
 
 ---
 

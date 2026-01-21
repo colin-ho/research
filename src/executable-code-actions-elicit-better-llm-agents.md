@@ -69,8 +69,10 @@ The safety implications of code-executing agents require attention. The paper ac
 - [Agent Design Patterns](./agent-design-patterns.md) — Cites CodeAct directly for multi-layer action space pattern; code-based actions explain why production agents use few tools
 - [Recursive Language Models](./recursive-language-models.md) — Both use code/REPL as the interface for agent actions; RLMs extend this to context decomposition
 - [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — CodeAct exemplifies the bitter lesson: leveraging models' existing code knowledge rather than hand-crafting tool schemas
+- [The Bitter Lesson](./the-bitter-lesson.md) — Foundational thesis that CodeAct instantiates: general methods (code) beat hand-crafted schemas
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — CodeAct's self-debugging loop maintains decision continuity, supporting single-threaded agent designs
 - [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Both address long-horizon agent execution; CodeAct through self-debugging, AgentFold through context management
+- [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Multi-turn self-debugging adds context but enables recovery; shows tradeoff between context growth and error correction
 
 ---
 

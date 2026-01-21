@@ -89,6 +89,7 @@ Agents improve by reflecting on trajectories, distilling into memories/skills st
 - [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Implements learned context offloading through multi-scale folding operations
 - [Agentic Context Engineering](./agentic-context-engineering.md) — Delta-based context evolution as alternative to the static patterns described here
 - [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Asynchronous context preprocessing as complement to runtime context management patterns
+- [Context Graphs: AI's Trillion-Dollar Opportunity](./context-graphs-ais-trillion-dollar-opportunity.md) — Decision trace capture as the durable infrastructure that persists regardless of which patterns evolve
 
 ---
 

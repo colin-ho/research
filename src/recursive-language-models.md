@@ -117,10 +117,12 @@ Related approaches:
 - [Context Rot](./context-rot-how-increasing-input-tokens-impacts-llm-performance.md) — Empirical evidence for the performance degradation that RLMs sidestep through decomposition
 - [Agent Design Patterns](./agent-design-patterns.md) — Discusses context offloading and sub-agent isolation as production patterns; RLMs offer a complementary inference-time approach
 - [The Bitter Lesson](./the-bitter-lesson.md) — RLMs exemplify letting models discover their own context strategies rather than hand-crafting retrieval pipelines
+- [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — RLMs provide evidence for the bitter lesson trajectory: models learning context management rather than relying on hand-crafted patterns
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both address context fragmentation; RLMs use recursive calls while maintaining decision continuity
 - [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Both use Python REPL as agent interface; CodeAct for tool execution, RLMs for context manipulation
 - [AgentFold](./agentfold-long-horizon-web-agents-proactive-context-management.md) — Alternative approach to context rot: learned folding vs recursive decomposition
 - [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Both are inference-time scaling axes; sleep-time preprocesses context, RLMs decompose at query time
+- [Agentic Context Engineering](./agentic-context-engineering.md) — Another inference-time context management approach; ACE evolves context across runs, RLMs decompose within runs
 
 ---
 

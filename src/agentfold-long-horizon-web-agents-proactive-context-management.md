@@ -85,6 +85,9 @@ The authors identify reinforcement learning as the clear next step: the current 
 - [Don't Build Multi-Agents](./dont-build-multi-agents.md) — Both favor single-threaded designs with context compression over distributing work across agents
 - [The Bitter Lesson](./the-bitter-lesson.md) — AgentFold exemplifies learning folding policies rather than hard-coding summarization rules
 - [Learning the Bitter Lesson](./learning-the-bitter-lesson.md) — Trained context management as evolution toward models handling their own scaffolding
+- [Agentic Context Engineering](./agentic-context-engineering.md) — Both evolve context; AgentFold compresses history within runs, ACE accumulates insights across runs
+- [Sleep-time Compute](./sleep-time-compute-beyond-inference-scaling-at-test-time.md) — Complementary timing: sleep-time preprocesses, AgentFold manages runtime context
+- [CodeAct](./executable-code-actions-elicit-better-llm-agents.md) — Both address long-horizon execution; CodeAct through self-debugging, AgentFold through compression
 
 ---
 
