@@ -4,6 +4,7 @@
 **Author:** Animesh Koratana
 **Publication Date:** December 28, 2025
 **URL:** https://x.com/akoratana/article/2005303231660867619
+**Raw Content:** [raw/how-to-build-a-context-graph.txt](raw/how-to-build-a-context-graph.txt)
 **Reading Time:** 15 min
 **Difficulty Level:** advanced
 **Tags:** context graphs, agents, world models, organizational knowledge, graph embeddings, systems design, decision traces

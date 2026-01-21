@@ -4,6 +4,7 @@
 **Author:** Lance Martin
 **Publication Date:** July 30, 2025
 **URL:** https://rlancemartin.github.io/2025/07/30/bitter_lesson/
+**Raw Content:** [raw/learning-the-bitter-lesson.txt](raw/learning-the-bitter-lesson.txt)
 **Reading Time:** ~10 minutes
 **Difficulty Level:** intermediate
 **Tags:** ai-engineering, bitter-lesson, agent-architecture, llm-applications, langgraph

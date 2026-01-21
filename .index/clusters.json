@@ -2,49 +2,50 @@
   "clusters": [
     {
       "id": "resource-optimization",
-      "name": "Efficiency Optimization In Language Model Inference & Web Agents",
+      "name": "Context Management & Efficiency Optimization In Language Model Inference",
       "notes": [
         "agentfold-long-horizon-web-agents-proactive-context-management.md",
+        "demystifying-evals-for-ai-agents.md",
         "recursive-language-models.md",
         "sleep-time-compute-beyond-inference-scaling-at-test-time.md",
         "the-bitter-lesson.md",
         "the-context-graph-manifesto.md"
       ],
       "dominant_themes": [
-        "efficiency optimization in language model inference",
-        "web agents",
         "context management",
+        "efficiency optimization in language model inference",
         "long-horizon tasks",
-        "folding operations"
+        "scaling challenges for long-horizon reasoning",
+        "memory and attention management in ai systems"
       ]
     },
     {
       "id": "architectural-patterns",
-      "name": "Automated Prompt Engineering & Three-Component Architecture",
+      "name": "Context Management And Evolution & Self-Improving Ai Systems",
       "notes": [
         "agentic-context-engineering.md",
         "context-rot-how-increasing-input-tokens-impacts-llm-performance.md"
       ],
       "dominant_themes": [
-        "automated prompt engineering",
-        "three-component architecture",
+        "context management and evolution",
         "self-improving ai systems",
-        "agent architectures and design patterns",
-        "agentic context engineering"
+        "delta updates",
+        "efficient inference-time adaptation",
+        "three-component architecture"
       ]
     },
     {
       "id": "scalability-challenges",
-      "name": "Decision Traces & Systems Of Record",
+      "name": "Decision Traces & Organizational Memory",
       "notes": [
         "context-graphs-ais-trillion-dollar-opportunity.md",
         "what-the-ontology-debate-gets-wrong.md"
       ],
       "dominant_themes": [
         "decision traces",
+        "organizational memory",
         "systems of record",
-        "enterprise software disruption",
-        "autonomous systems",
+        "ai-native architecture",
         "context graphs"
       ]
     },
@@ -64,22 +65,22 @@
         "multi-agent systems",
         "event clock vs state clock",
         "context graph",
-        "progressive disclosure",
-        "resource optimization"
+        "context management",
+        "context offloading"
       ]
     },
     {
       "id": "evolution-of-ai-capabilities",
-      "name": "Systems Of Record & Ai Agents",
+      "name": "Ai-Driven Workflow Automation & Enterprise Software Evolution",
       "notes": [
         "long-live-systems-of-record.md"
       ],
       "dominant_themes": [
-        "systems of record",
-        "ai agents",
-        "semantic definitions",
-        "data governance and architecture",
-        "enterprise data architecture"
+        "ai-driven workflow automation",
+        "enterprise software evolution",
+        "data contracts",
+        "technology platform strategy",
+        "systems of record"
       ]
     }
   ]

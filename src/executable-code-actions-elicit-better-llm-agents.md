@@ -4,6 +4,7 @@
 **Author:** Xingyao Wang, Yangyi Chen, Lifan Yuan, Yizhe Zhang, Yunzhu Li, Hao Peng, Heng Ji
 **Publication Date:** February 2024 (ICML 2024)
 **URL:** https://arxiv.org/abs/2402.01030
+**Raw Content:** [raw/executable-code-actions-elicit-better-llm-agents.txt](raw/executable-code-actions-elicit-better-llm-agents.txt)
 **Reading Time:** 25 minutes
 **Difficulty Level:** intermediate
 **Tags:** agents, code-generation, tool-use, LLM, benchmarks, python, action-space

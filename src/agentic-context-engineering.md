@@ -4,6 +4,7 @@
 **Authors:** Qizheng Zhang, Changran Hu, Shubhangi Upasani, Boyuan Ma, Fenglu Hong, Vamsidhar Kamanuru, Jay Rainton, Chen Wu, Mengmeng Ji, Hanchen Li, Urmish Thakker, James Zou, Kunle Olukotun (Stanford, SambaNova, UC Berkeley)
 **Publication Date:** October 2025
 **URL:** https://arxiv.org/html/2510.04618v1
+**Raw Content:** [raw/agentic-context-engineering.txt](raw/agentic-context-engineering.txt)
 **Reading Time:** 25 minutes
 **Difficulty Level:** advanced
 **Tags:** context engineering, LLM agents, prompt optimization, self-improvement, meta-learning

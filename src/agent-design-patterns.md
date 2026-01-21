@@ -4,6 +4,7 @@
 **Author:** Lance Martin
 **Publication Date:** 2026-01-09
 **URL:** https://rlancemartin.github.io/2026/01/09/agent_design/
+**Raw Content:** [raw/agent-design-patterns.txt](raw/agent-design-patterns.txt)
 **Reading Time:** ~10 minutes
 **Difficulty Level:** intermediate
 **Tags:** ai-agents, design-patterns, context-management, claude-code, mcp, multi-agent-systems

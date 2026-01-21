@@ -4,6 +4,7 @@
 **Author:** Kevin Lin, Charlie Snell, Yu Wang, Charles Packer, Sarah Wooders, Ion Stoica, Joseph E. Gonzalez (Letta, UC Berkeley)
 **Publication Date:** April 2025
 **URL:** https://arxiv.org/html/2504.13171v1
+**Raw Content:** [raw/sleep-time-compute-beyond-inference-scaling-at-test-time.txt](raw/sleep-time-compute-beyond-inference-scaling-at-test-time.txt)
 **Reading Time:** 25 minutes
 **Difficulty Level:** advanced
 **Tags:** inference-scaling, test-time-compute, context-processing, LLM-optimization, reasoning, amortization

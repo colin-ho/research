@@ -4,6 +4,7 @@
 **Author:** Rich Sutton
 **Publication Date:** March 13, 2019
 **URL:** http://www.incompleteideas.net/IncIdeas/BitterLesson.html
+**Raw Content:** [raw/the-bitter-lesson.txt](raw/the-bitter-lesson.txt)
 **Reading Time:** 5 minutes
 **Difficulty Level:** intermediate
 **Tags:** AI research, scaling, search, learning, computation, Moore's law, meta-methods

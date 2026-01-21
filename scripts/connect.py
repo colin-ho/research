@@ -69,21 +69,21 @@ def compute_similarity(a: dict, b: dict, a_tags: list, b_tags: list) -> tuple[fl
     return score, reasons
 
 
-def build_graph(embeddings: dict, manifest: dict) -> dict:
-    """Build connection graph from embeddings and manifest."""
+def build_graph(fingerprints: dict, manifest: dict) -> dict:
+    """Build connection graph from fingerprints and manifest."""
     edges = []
-    files = list(embeddings.keys())
+    files = list(fingerprints.keys())
 
     for i, source in enumerate(files):
         for target in files[i + 1:]:
-            source_embed = embeddings[source]
-            target_embed = embeddings[target]
+            source_fp = fingerprints[source]
+            target_fp = fingerprints[target]
 
             source_tags = manifest.get("files", {}).get(source, {}).get("tags", [])
             target_tags = manifest.get("files", {}).get(target, {}).get("tags", [])
 
             score, reasons = compute_similarity(
-                source_embed, target_embed, source_tags, target_tags
+                source_fp, target_fp, source_tags, target_tags
             )
 
             if score > 0.05 and reasons:  # Threshold for inclusion
@@ -159,11 +159,11 @@ def main():
     parser.add_argument("--update-files", action="store_true", help="Update Related Notes sections in files")
     args = parser.parse_args()
 
-    embeddings = load_index("embeddings")
+    fingerprints = load_index("fingerprints")
     manifest = load_index("manifest")
 
-    if not embeddings:
-        print("Error: No embeddings found. Run embed.py first.")
+    if not fingerprints:
+        print("Error: No fingerprints found. Run fingerprint.py first.")
         return 1
 
     if not manifest.get("files"):
@@ -171,8 +171,8 @@ def main():
         return 1
 
     # For now, always do full rebuild (incremental would need tracking what changed)
-    print(f"Computing connections for {len(embeddings)} notes...")
-    graph = build_graph(embeddings, manifest)
+    print(f"Computing connections for {len(fingerprints)} notes...")
+    graph = build_graph(fingerprints, manifest)
 
     save_index("graph", graph)
     print(f"Generated {len(graph['edges'])} connection edges")

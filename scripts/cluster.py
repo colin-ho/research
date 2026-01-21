@@ -19,10 +19,10 @@ from utils import (
 )
 
 
-def extract_all_themes(embeddings: dict) -> Counter:
+def extract_all_themes(fingerprints: dict) -> Counter:
     """Extract all themes across all notes with frequency counts."""
     theme_counts = Counter()
-    for filename, embed in embeddings.items():
+    for filename, fp in fingerprints.items():
         for theme in embed.get("themes", []):
             theme_counts[theme.lower()] += 1
     return theme_counts
@@ -46,7 +46,7 @@ def extract_words(phrase: str) -> set:
     return words
 
 
-def cluster_notes(embeddings: dict, manifest: dict, k: int = 5) -> list[dict]:
+def cluster_notes(fingerprints: dict, manifest: dict, k: int = 5) -> list[dict]:
     """Cluster notes by theme using word-level matching.
 
     Algorithm:
@@ -54,11 +54,11 @@ def cluster_notes(embeddings: dict, manifest: dict, k: int = 5) -> list[dict]:
     2. Assign notes based on word overlap with seeds (not accumulated)
     3. Balance cluster sizes
     """
-    if len(embeddings) < k:
-        k = len(embeddings)
+    if len(fingerprints) < k:
+        k = len(fingerprints)
 
     # Get theme frequency
-    theme_counts = extract_all_themes(embeddings)
+    theme_counts = extract_all_themes(fingerprints)
 
     # Select diverse seed themes (avoid word overlap between seeds)
     clusters = []
@@ -84,8 +84,8 @@ def cluster_notes(embeddings: dict, manifest: dict, k: int = 5) -> list[dict]:
 
     # First pass: assign notes based on seed word overlap
     unassigned = []
-    for filename, embed in embeddings.items():
-        signature = compute_theme_signature(embed)
+    for filename, fp in fingerprints.items():
+        signature = compute_theme_signature(fp)
         signature_words = set()
         for phrase in signature:
             signature_words.update(extract_words(phrase))
@@ -140,16 +140,16 @@ def main():
     parser.add_argument("--k", type=int, default=5, help="Number of clusters")
     args = parser.parse_args()
 
-    embeddings = load_index("embeddings")
+    fingerprints = load_index("fingerprints")
     manifest = load_index("manifest")
 
-    if not embeddings:
-        print("Error: No embeddings found. Run embed.py first.")
+    if not fingerprints:
+        print("Error: No fingerprints found. Run fingerprint.py first.")
         return 1
 
-    print(f"Clustering {len(embeddings)} notes into {args.k} clusters...")
+    print(f"Clustering {len(fingerprints)} notes into {args.k} clusters...")
 
-    clusters = cluster_notes(embeddings, manifest, k=args.k)
+    clusters = cluster_notes(fingerprints, manifest, k=args.k)
 
     save_index("clusters", {"clusters": clusters})
 

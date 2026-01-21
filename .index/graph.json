@@ -542,6 +542,14 @@
       ]
     },
     {
+      "source": "executable-code-actions-elicit-better-llm-agents.md",
+      "target": "demystifying-evals-for-ai-agents.md",
+      "score": 0.067,
+      "reasons": [
+        "related:0.05"
+      ]
+    },
+    {
       "source": "agent-design-patterns.md",
       "target": "the-bitter-lesson.md",
       "score": 0.064,
@@ -558,9 +566,41 @@
       ]
     },
     {
+      "source": "agent-design-patterns.md",
+      "target": "demystifying-evals-for-ai-agents.md",
+      "score": 0.058,
+      "reasons": [
+        "related:0.05"
+      ]
+    },
+    {
       "source": "long-live-systems-of-record.md",
       "target": "sleep-time-compute-beyond-inference-scaling-at-test-time.md",
       "score": 0.058,
+      "reasons": [
+        "related:0.05"
+      ]
+    },
+    {
+      "source": "agentfold-long-horizon-web-agents-proactive-context-management.md",
+      "target": "demystifying-evals-for-ai-agents.md",
+      "score": 0.053,
+      "reasons": [
+        "related:0.05"
+      ]
+    },
+    {
+      "source": "recursive-language-models.md",
+      "target": "demystifying-evals-for-ai-agents.md",
+      "score": 0.053,
+      "reasons": [
+        "related:0.05"
+      ]
+    },
+    {
+      "source": "context-rot-how-increasing-input-tokens-impacts-llm-performance.md",
+      "target": "demystifying-evals-for-ai-agents.md",
+      "score": 0.051,
       "reasons": [
         "related:0.05"
       ]

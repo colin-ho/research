@@ -4,6 +4,7 @@
 **Author:** Jaya Gupta, Ashu Garg
 **Publication Date:** 2025-12-22
 **URL:** https://foundationcapital.com/context-graphs-ais-trillion-dollar-opportunity/
+**Raw Content:** [raw/context-graphs-ais-trillion-dollar-opportunity.txt](raw/context-graphs-ais-trillion-dollar-opportunity.txt)
 **Reading Time:** 15 min
 **Difficulty Level:** intermediate
 **Tags:** ai-agents, enterprise-software, systems-of-record, decision-traces, context-graphs, venture-capital

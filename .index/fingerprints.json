@@ -671,5 +671,45 @@
       "organizational intelligence",
       "DevOps and operational intelligence"
     ]
+  },
+  "demystifying-evals-for-ai-agents.md": {
+    "key_concepts": [
+      "AI agent evaluation",
+      "multi-turn interactions",
+      "grader types",
+      "code-based graders",
+      "model-based graders",
+      "human graders",
+      "non-deterministic behavior",
+      "pass@k metrics",
+      "transcript analysis",
+      "environment state verification"
+    ],
+    "main_claims": [
+      "AI agents require different evaluation approaches than single-turn LLMs due to their multi-turn, autonomous, and stateful nature",
+      "Effective agent evaluation requires combining code-based, model-based, and human graders to capture different aspects of performance",
+      "Starting with 20-50 realistic tasks early in development prevents reactive debugging and enables confident iteration",
+      "Agent evaluation must assess both conversation transcripts and final environment outcomes",
+      "Non-deterministic agent behavior requires specialized metrics like pass@k rather than simple binary success rates"
+    ],
+    "themes": [
+      "AI system evaluation methodologies",
+      "Quality assurance for autonomous systems",
+      "MLOps and AI engineering practices",
+      "Multi-modal assessment frameworks",
+      "Development lifecycle optimization"
+    ],
+    "related_to": [
+      "LLM evaluation frameworks",
+      "AI safety and alignment",
+      "Automated testing strategies",
+      "Multi-agent systems",
+      "Human-AI interaction design",
+      "Production AI monitoring",
+      "AI development workflows",
+      "Tool-using AI systems",
+      "Conversational AI assessment",
+      "Computer automation testing"
+    ]
   }
 }

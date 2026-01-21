@@ -4,6 +4,7 @@
 **Author:** Kelly Hong, Anton Troynikov, Jeff Huber (Chroma)
 **Publication Date:** July 14, 2025
 **URL:** https://research.trychroma.com/context-rot
+**Raw Content:** [raw/context-rot-how-increasing-input-tokens-impacts-llm-performance.txt](raw/context-rot-how-increasing-input-tokens-impacts-llm-performance.txt)
 **Reading Time:** ~15 minutes
 **Difficulty Level:** intermediate
 **Tags:** context-windows, llm-evaluation, benchmarks, retrieval, attention-mechanisms, context-engineering

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-01-21T06:14:07Z",
+  "updated": "2026-01-21T18:13:49Z",
   "files": {
     "agent-design-patterns.md": {
-      "hash": "sha256:a1b6216a408402202b420c7999b9987f1edbd77609b98f2fbbb135f40d08a275",
+      "hash": "sha256:d68b6ed1c72a50fe975e9a9ccda3fc8ca32b34746895af6e33cd8d3512741c03",
       "title": "Agent Design Patterns",
       "tags": [
         "ai-agents",
@@ -19,7 +19,7 @@
       "url": "https://rlancemartin.github.io/2026/01/09/agent_design/"
     },
     "agentfold-long-horizon-web-agents-proactive-context-management.md": {
-      "hash": "sha256:e4d8d3f45d355a17572d2bd80dd1f69108dcd6a7d1d8ff5c6862d4819105e6f1",
+      "hash": "sha256:c5202789a952d1c20d0661492d6e7f6f9955e3ac30603c1dedb041e763dba9de",
       "title": "AgentFold: Long-Horizon Web Agents with Proactive Context Management",
       "tags": [
         "agents",
@@ -37,7 +37,7 @@
       "url": "https://arxiv.org/html/2510.24699v1"
     },
     "agentic-context-engineering.md": {
-      "hash": "sha256:c703d4ee560035162d95c3fdbb420ce3164bb1ac0dbc29f4ced6c1b7bd77cf5c",
+      "hash": "sha256:a76df9a9a449f548fdc4feecb9cc0ca0ca85d189fcf2f34d769cf082f4c9b9bb",
       "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
       "tags": [
         "context engineering",
@@ -52,7 +52,7 @@
       "url": "https://arxiv.org/html/2510.04618v1"
     },
     "context-graphs-ais-trillion-dollar-opportunity.md": {
-      "hash": "sha256:b5a3bfab86b16ae6aa7379bd823e3e1fca9a512cd57521edbe2a4bb74b2d6eae",
+      "hash": "sha256:fd3d5f78a5721b91344bf7b9243094409e66170db337df4ed0e12649beb6cb48",
       "title": "Context Graphs: AI's Trillion-Dollar Opportunity",
       "tags": [
         "ai-agents",
@@ -68,7 +68,7 @@
       "url": "https://foundationcapital.com/context-graphs-ais-trillion-dollar-opportunity/"
     },
     "context-rot-how-increasing-input-tokens-impacts-llm-performance.md": {
-      "hash": "sha256:71bd22acda8fa749a035dead1e318431d3560c7dab9865d27a5188a7b08484ea",
+      "hash": "sha256:01156932bacf3f4111c56f062b5d9b71f77851f7fa64a0aae5a885d1a525e6cb",
       "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
       "tags": [
         "context-windows",
@@ -84,7 +84,7 @@
       "url": "https://research.trychroma.com/context-rot"
     },
     "dont-build-multi-agents.md": {
-      "hash": "sha256:97f99e5ec0b32f4e04dabd13a2bb544e459a2928896159531dcd42d62e25cccf",
+      "hash": "sha256:a6c3cf00d7193d3741a1e93070541d60712bb08d40449c1c4a73b13650e59063",
       "title": "Don't Build Multi-Agents",
       "tags": [
         "multi-agent systems",
@@ -99,7 +99,7 @@
       "url": "https://cognition.ai/blog/dont-build-multi-agents"
     },
     "executable-code-actions-elicit-better-llm-agents.md": {
-      "hash": "sha256:331b48ce85291a815929db6fcbc2905e8702903b8d2c879d6e40ec9911ae7d2c",
+      "hash": "sha256:b53de266a8dfecd9bc655bc59d15426511e0a4adc2bb578fb3100f6fb57c4774",
       "title": "Executable Code Actions Elicit Better LLM Agents",
       "tags": [
         "agents",
@@ -116,7 +116,7 @@
       "url": "https://arxiv.org/abs/2402.01030"
     },
     "how-to-build-a-context-graph.md": {
-      "hash": "sha256:b019f98d9f9e668749d61ca5f3a556537eb7f1bcd05b7641950f083679d49a88",
+      "hash": "sha256:c506fc83e61f284ee67000d281145722cd630ef4076cc1ad5e9278959619f349",
       "title": "How to Build a Context Graph",
       "tags": [
         "context graphs",
@@ -133,7 +133,7 @@
       "url": "https://x.com/akoratana/article/2005303231660867619"
     },
     "learning-the-bitter-lesson.md": {
-      "hash": "sha256:36cca0c740bf2f91aab0e68f88ab4f9a792f8687217e498bfae9fd47bf58422e",
+      "hash": "sha256:c2539a57726e669969c7e8a45fe911cbada390bc36a21c9d49ce2eaac81b126d",
       "title": "Learning the Bitter Lesson",
       "tags": [
         "ai-engineering",
@@ -148,7 +148,7 @@
       "url": "https://rlancemartin.github.io/2025/07/30/bitter_lesson/"
     },
     "long-live-systems-of-record.md": {
-      "hash": "sha256:b51de867a9884b2979412a7a06a7959d37cdb76147f3185087db0e1ce1f9c51e",
+      "hash": "sha256:e52b2eac64e6529bb52a1a8704507621073fec0f24fc3281e1eaed622d10a825",
       "title": "Long Live Systems of Record",
       "tags": [
         "agents",
@@ -165,7 +165,7 @@
       "url": "https://cloudedjudgement.substack.com/p/clouded-judgement-121225-long-live"
     },
     "recursive-language-models.md": {
-      "hash": "sha256:e4439f6dc56592ba3d7e699b01fe802f9317ef28f9096aa140e8df07b136bb7e",
+      "hash": "sha256:66cf2d10ee480086a966511db54bc2172647c783fd7145a6e73aace341d0f54c",
       "title": "Recursive Language Models",
       "tags": [
         "long-context",
@@ -180,7 +180,7 @@
       "url": "https://alexzhang13.github.io/blog/2025/rlm/"
     },
     "sleep-time-compute-beyond-inference-scaling-at-test-time.md": {
-      "hash": "sha256:5ecf5e7dbe75cb1a17c2990cb53fcd6872b817e330dbb7acc8231321e6ab09a0",
+      "hash": "sha256:d9de8e614ff85d5c60f584813277a6e9d790babc05fd7c33d89a6e4f382918e7",
       "title": "Sleep-time Compute: Beyond Inference Scaling at Test-time",
       "tags": [
         "inference-scaling",
@@ -196,7 +196,7 @@
       "url": "https://arxiv.org/html/2504.13171v1"
     },
     "the-bitter-lesson.md": {
-      "hash": "sha256:1cdcc7f598e7941c2346a7c1866917e302bed66dd10d17c90b76d037df4c7158",
+      "hash": "sha256:21202ffd19e4e29fb5bd1dcc1a6c532164136325d3f9ad236f1ab84b8fa686b9",
       "title": "The Bitter Lesson",
       "tags": [
         "AI research",
@@ -213,7 +213,7 @@
       "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
     },
     "the-context-graph-manifesto.md": {
-      "hash": "sha256:6a8ccc1aa1eb3ad665874e021ffa3d2b856613a44c88f339dfce79d7c562db4e",
+      "hash": "sha256:5f16b559872c99eb4bb88146c040c54750ba79d04f3bb7fd2971b9f94ab7956d",
       "title": "The Context Graph Manifesto",
       "tags": [
         "context-graphs",
@@ -231,7 +231,7 @@
       "url": "https://x.com/trustspooky/article/2006481858289361339"
     },
     "what-everyone-is-getting-wrong-about-context.md": {
-      "hash": "sha256:3bde9bd420a3088507ba51a4713b67f4c50c806b7327964425e82ab2eda37e8d",
+      "hash": "sha256:6a5b38675412cad85763d856e49baf09cd139009bf84783581bdb192d46f01fb",
       "title": "What Everyone Is Getting Wrong About Context",
       "tags": [
         "context-graph",
@@ -249,7 +249,7 @@
       "url": "https://x.com/GilFeig/article/2009683673558462584"
     },
     "what-the-ontology-debate-gets-wrong.md": {
-      "hash": "sha256:1b9dc52fdc1290d8a5e36ea26e480321306b9a3b383278dccb661bff60cb3ac9",
+      "hash": "sha256:1a4470597117017b199f68dc7b22d2c9399f2fc9d3e756cebe72f802b9a14d1e",
       "title": "What the Ontology Debate Gets Wrong",
       "tags": [
         "context-graphs",
@@ -266,7 +266,7 @@
       "url": "https://x.com/KirkMarple/article/2008082060817342869"
     },
     "wtf-is-a-context-graph.md": {
-      "hash": "sha256:068c0a35f765a67f705f0df21ad67a7db47c46544811621e092ebf6c22c49e91",
+      "hash": "sha256:43a4d6c17012f0038cf027581959fc916d03bc1a8e0d624d1e553e8d912eac08",
       "title": "WTF is a Context Graph? A Guide to the Trillion-Dollar Problem",
       "tags": [
         "context graphs",
@@ -282,6 +282,22 @@
       "date": "2026-01-20",
       "publication_date": "2026-01-20",
       "url": "https://x.com/parcadei/article/2013713799719559480"
+    },
+    "demystifying-evals-for-ai-agents.md": {
+      "hash": "sha256:67debeb53bfd63a5378b192050f46337de4ba789c3d0899924eaa41d2b598762",
+      "title": "Demystifying evals for AI agents",
+      "tags": [
+        "ai-agents",
+        "evaluation",
+        "testing",
+        "mlops",
+        "engineering",
+        "quality-assurance"
+      ],
+      "author": "Mikaela Grace, Jeremy Hadfield, Rodrigo Olivares, and Jiri De Jonghe",
+      "date": "2026-01-21",
+      "publication_date": "Jan 09, 2026",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
     }
   }
 }

@@ -4,6 +4,7 @@
 **Author:** Gil Feig
 **Publication Date:** January 9, 2026
 **URL:** https://x.com/GilFeig/article/2009683673558462584
+**Raw Content:** [raw/what-everyone-is-getting-wrong-about-context.txt](raw/what-everyone-is-getting-wrong-about-context.txt)
 **Reading Time:** 8 min
 **Difficulty Level:** intermediate
 **Tags:** context-graph, LLM, integrations, RAG, data-selection, provenance, caching, enterprise-AI

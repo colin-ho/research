@@ -4,6 +4,7 @@
 **Author:** Kirk Marple
 **Publication Date:** 2026-01-05
 **URL:** https://x.com/KirkMarple/article/2008082060817342869
+**Raw Content:** [raw/what-the-ontology-debate-gets-wrong.txt](raw/what-the-ontology-debate-gets-wrong.txt)
 **Reading Time:** 15 minutes
 **Difficulty Level:** intermediate
 **Tags:** context-graphs, ontology, knowledge-graphs, enterprise-data, semantic-web, agent-infrastructure, temporal-data

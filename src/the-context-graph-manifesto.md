@@ -4,6 +4,7 @@
 **Author:** Mark Sherwood (@TrustSpooky)
 **Publication Date:** January 2025
 **URL:** https://x.com/trustspooky/article/2006481858289361339
+**Raw Content:** [raw/the-context-graph-manifesto.txt](raw/the-context-graph-manifesto.txt)
 **Reading Time:** 20 minutes
 **Difficulty Level:** intermediate
 **Tags:** context-graphs, knowledge-graphs, RAG, LLMs, ontologies, RDF, triplestores, AI-infrastructure

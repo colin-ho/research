@@ -4,6 +4,7 @@
 **Author:** Jamin Ball
 **Publication Date:** 2025-12-12
 **URL:** https://cloudedjudgement.substack.com/p/clouded-judgement-121225-long-live
+**Raw Content:** [raw/long-live-systems-of-record.txt](raw/long-live-systems-of-record.txt)
 **Reading Time:** 10-12 minutes
 **Difficulty Level:** intermediate
 **Tags:** agents, enterprise-software, systems-of-record, data-architecture, AI, SaaS, venture-capital

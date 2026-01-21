@@ -4,6 +4,7 @@
 **Author:** @parcadei
 **Publication Date:** 2026-01-20
 **URL:** https://x.com/parcadei/article/2013713799719559480
+**Raw Content:** [raw/wtf-is-a-context-graph.txt](raw/wtf-is-a-context-graph.txt)
 **Reading Time:** 15-20 minutes
 **Difficulty Level:** intermediate
 **Tags:** context graphs, AI agents, systems of record, knowledge graphs, decision traces, world models, enterprise AI, data infrastructure

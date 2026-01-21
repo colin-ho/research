@@ -4,6 +4,7 @@
 **Authors:** [Alex L. Zhang](https://twitter.com/a1zhang), [Omar Khattab](https://arxiv.org/abs/2004.12832) (MIT CSAIL)
 **Publication Date:** October 15, 2025
 **URL:** https://alexzhang13.github.io/blog/2025/rlm/
+**Raw Content:** [raw/recursive-language-models.txt](raw/recursive-language-models.txt)
 **Paper:** https://arxiv.org/abs/2512.24601v1
 **Code:** https://github.com/alexzhang13/rlm | [minimal implementation](https://github.com/alexzhang13/rlm-minimal)
 **Reading Time:** ~15 minutes

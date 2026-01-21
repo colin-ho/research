@@ -10,6 +10,7 @@ import re
 import subprocess
 import sys
 from datetime import datetime
+from urllib.parse import urlparse
 
 import anthropic
 import requests
@@ -21,17 +22,68 @@ from utils import (
 )
 
 
+# Domains that require JavaScript rendering
+JS_REQUIRED_DOMAINS = {
+    "x.com",
+    "twitter.com",
+    "linkedin.com",
+    "facebook.com",
+}
+
+
+def needs_js_rendering(url: str) -> bool:
+    """Check if URL requires JavaScript rendering."""
+    domain = urlparse(url).netloc.lower()
+    # Strip www. prefix
+    if domain.startswith("www."):
+        domain = domain[4:]
+    return domain in JS_REQUIRED_DOMAINS
+
+
+def fetch_with_jina(url: str) -> tuple[str, str]:
+    """Fetch page content using Jina Reader API for JS-rendered sites.
+
+    Returns (content, title) tuple.
+    """
+    jina_url = f"https://r.jina.ai/{url}"
+    headers = {
+        "Accept": "text/plain",
+    }
+    response = requests.get(jina_url, headers=headers, timeout=60)
+    response.raise_for_status()
+
+    text = response.text
+
+    # Jina returns markdown with title as first H1
+    title = ""
+    for line in text.split("\n"):
+        if line.startswith("# "):
+            title = line[2:].strip()
+            break
+
+    return text, title
+
+
 def fetch_content(url: str) -> tuple[str, str]:
     """Fetch and clean article content.
 
     Returns (content, title) tuple.
+    Uses Jina Reader API for JS-heavy sites, requests for others.
+    Falls back to Jina on SSL/connection errors.
     """
+    if needs_js_rendering(url):
+        print("  Using Jina Reader API for JS-rendered site...")
+        return fetch_with_jina(url)
+
     headers = {
         "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
     }
-
-    response = requests.get(url, headers=headers, timeout=30)
-    response.raise_for_status()
+    try:
+        response = requests.get(url, headers=headers, timeout=30)
+        response.raise_for_status()
+    except (requests.exceptions.SSLError, requests.exceptions.ConnectionError) as e:
+        print(f"  Direct fetch failed ({type(e).__name__}), falling back to Jina...")
+        return fetch_with_jina(url)
 
     soup = BeautifulSoup(response.text, "html.parser")
 
@@ -189,6 +241,23 @@ def main():
             path = SRC_DIR / f"{filename}.md"
             counter += 1
 
+    # Save raw content to raw/ directory
+    raw_dir = SRC_DIR / "raw"
+    raw_dir.mkdir(exist_ok=True)
+    raw_filename = f"{filename}.txt"
+    raw_path = raw_dir / raw_filename
+    raw_path.write_text(f"URL: {args.url}\nTitle: {page_title}\n\n{content}", encoding="utf-8")
+    print(f"Raw content saved to: {raw_path}")
+
+    # Add raw content pointer to note after URL line
+    note_lines = note.split("\n")
+    updated_lines = []
+    for line in note_lines:
+        updated_lines.append(line)
+        if line.startswith("**URL:**"):
+            updated_lines.append(f"**Raw Content:** [raw/{raw_filename}](raw/{raw_filename})")
+    note = "\n".join(updated_lines)
+
     path.write_text(note, encoding="utf-8")
     print(f"Written to: {path}")
 
@@ -197,10 +266,16 @@ def main():
     subprocess.run([sys.executable, "scripts/index.py"], check=True)
 
     print("Generating fingerprint...")
-    subprocess.run([sys.executable, "scripts/embed.py", path.name], check=True)
+    subprocess.run([sys.executable, "scripts/fingerprint.py", path.name], check=True)
 
     print("Updating connections...")
     subprocess.run([sys.executable, "scripts/connect.py", "--incremental"], check=True)
+
+    print("Updating clusters...")
+    subprocess.run([sys.executable, "scripts/cluster.py"], check=True)
+
+    print("Generating synthesis...")
+    subprocess.run([sys.executable, "scripts/synthesize.py", "--all"], check=True)
 
     print(f"\nDone! New note: {path.name}")
     return 0

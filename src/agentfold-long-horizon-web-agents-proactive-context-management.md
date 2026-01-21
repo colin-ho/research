@@ -4,6 +4,7 @@
 **Authors:** Rui Ye, Zhongwang Zhang, Kuan Li, et al. (Tongyi Lab, Alibaba Group)
 **Publication Date:** 2025
 **URL:** https://arxiv.org/html/2510.24699v1
+**Raw Content:** [raw/agentfold-long-horizon-web-agents-proactive-context-management.txt](raw/agentfold-long-horizon-web-agents-proactive-context-management.txt)
 **Reading Time:** 25 minutes
 **Difficulty Level:** advanced
 **Tags:** agents, context management, web agents, long-horizon tasks, LLM, memory, summarization, context window

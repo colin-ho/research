@@ -4,6 +4,7 @@
 **Author:** Walden Yan
 **Publication Date:** June 12, 2025
 **URL:** https://cognition.ai/blog/dont-build-multi-agents
+**Raw Content:** [raw/dont-build-multi-agents.txt](raw/dont-build-multi-agents.txt)
 **Reading Time:** ~8 minutes
 **Difficulty Level:** intermediate
 **Tags:** multi-agent systems, agent architecture, context engineering, Devin, single-agent design
